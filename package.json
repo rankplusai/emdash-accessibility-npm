@@ -1,0 +1,33 @@
+{
+	"name": "emdash-accessibility-npm",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"license": "GPL-2.0-or-later",
+	"workspaces": [
+		"native"
+	],
+	"devDependencies": {
+		"@emdash-cms/blocks": "1.8.0",
+		"@emdash-cms/plugin-cli": "0.13.9",
+		"@emdash-cms/plugin-test": "0.2.16",
+		"emdash": "1.8.0",
+		"esbuild": "0.25.0",
+		"happy-dom": "21.0.4",
+		"tsdown": "0.23.11",
+		"typescript": "5.9.3",
+		"vitest": "4.1.12"
+	},
+	"overrides": {
+		"vite": {
+			"esbuild": "$esbuild"
+		}
+	},
+	"scripts": {
+		"gen": "node core/scripts/build-strings.mjs && node core/scripts/build-constants.mjs && node core/scripts/build-bundle.mjs",
+		"wp": "node core/scripts/render-wp.mjs",
+		"build": "npm run gen && npm run build --workspaces",
+		"test": "npm run gen && vitest run --passWithNoTests && npm run test --workspaces",
+		"typecheck": "npm run gen && tsc --noEmit -p core && npm run typecheck --workspaces"
+	}
+}

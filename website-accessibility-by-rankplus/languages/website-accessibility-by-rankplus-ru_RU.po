@@ -1,0 +1,893 @@
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 17:30+0200\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
+msgid "Is Rank+ - Website Accessibility working well for you?"
+msgstr "Rank+ - Website Accessibility хорошо работает у вас?"
+
+#: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
+msgid ""
+"A short review on WordPress.org helps other site owners find it. It takes "
+"about a minute."
+msgstr ""
+"Короткий отзыв на WordPress.org помогает другим владельцам сайтов найти "
+"плагин. Это займёт около минуты."
+
+#: includes/class-rpwa-review.php:119 includes/class-rpwa-review.php:142
+msgid "Rate on WordPress.org"
+msgstr "Оценить на WordPress.org"
+
+#: includes/class-rpwa-review.php:119 includes/class-rpwa-review.php:142
+#: includes/class-rpwa-review.php:178
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+#: includes/class-rpwa-review.php:120
+msgid "Maybe later"
+msgstr "Может быть, позже"
+
+#: includes/class-rpwa-review.php:121 includes/class-rpwa-review.php:143
+msgid "I already did"
+msgstr "Я уже оценил(а)"
+
+#: includes/class-rpwa-review.php:122 includes/class-rpwa-review.php:144
+msgid "Don't ask again"
+msgstr "Больше не спрашивать"
+
+#: includes/class-rpwa-review.php:153
+msgid "You are not allowed to do this."
+msgstr "У вас нет прав на это действие."
+
+#: includes/class-rpwa-review.php:177
+msgid "Rate this plugin"
+msgstr "Оценить плагин"
+
+#. translators: %s: link to the plugin's review page on WordPress.org.
+#: includes/class-rpwa-review.php:196
+#, php-format
+msgid "Finding this plugin useful? Please %s on WordPress.org."
+msgstr "Плагин оказался полезным? Пожалуйста, %s на WordPress.org."
+
+#: includes/class-rpwa-review.php:198
+msgid "leave a review"
+msgstr "оставьте отзыв"
+
+#: includes/class-rpwa-settings.php:24 includes/class-rpwa-settings.php:25
+#: includes/class-rpwa-widget.php:491
+msgid "Accessibility"
+msgstr "Доступность"
+
+#: includes/class-rpwa-settings.php:49 includes/class-rpwa-widget.php:520
+msgid "Highlight hidden elements"
+msgstr "Выделить скрытые элементы"
+
+#: includes/class-rpwa-settings.php:50 includes/class-rpwa-widget.php:518
+msgid "Keyboard navigation"
+msgstr "Навигация с клавиатуры"
+
+#: includes/class-rpwa-settings.php:51
+msgid "Smart navigation (number keys)"
+msgstr "Умная навигация (цифровые клавиши)"
+
+#: includes/class-rpwa-settings.php:52 includes/class-rpwa-widget.php:524
+msgid "Text reader"
+msgstr "Озвучивание текста"
+
+#: includes/class-rpwa-settings.php:53 includes/class-rpwa-widget.php:526
+msgid "Voice commands"
+msgstr "Голосовые команды"
+
+#: includes/class-rpwa-settings.php:54 includes/class-rpwa-widget.php:537
+msgid "High contrast"
+msgstr "Высокая контрастность"
+
+#: includes/class-rpwa-settings.php:55 includes/class-rpwa-widget.php:538
+msgid "Dark contrast"
+msgstr "Тёмная контрастность"
+
+#: includes/class-rpwa-settings.php:56 includes/class-rpwa-widget.php:539
+msgid "Light contrast"
+msgstr "Светлая контрастность"
+
+#: includes/class-rpwa-settings.php:57 includes/class-rpwa-widget.php:540
+msgid "Monochrome"
+msgstr "Монохромный режим"
+
+#: includes/class-rpwa-settings.php:58 includes/class-rpwa-widget.php:541
+msgid "Low saturation"
+msgstr "Низкая насыщенность"
+
+#: includes/class-rpwa-settings.php:59 includes/class-rpwa-widget.php:542
+msgid "High saturation"
+msgstr "Высокая насыщенность"
+
+#: includes/class-rpwa-settings.php:60 includes/class-rpwa-widget.php:549
+msgid "Protanopia"
+msgstr "Протанопия"
+
+#: includes/class-rpwa-settings.php:61 includes/class-rpwa-widget.php:550
+msgid "Deuteranopia"
+msgstr "Дейтеранопия"
+
+#: includes/class-rpwa-settings.php:62 includes/class-rpwa-widget.php:551
+msgid "Tritanopia"
+msgstr "Тританопия"
+
+#: includes/class-rpwa-settings.php:63 includes/class-rpwa-widget.php:552
+msgid "Achromatopsia"
+msgstr "Ахроматопсия"
+
+#: includes/class-rpwa-settings.php:64 includes/class-rpwa-widget.php:566
+msgid "Text size"
+msgstr "Размер текста"
+
+#: includes/class-rpwa-settings.php:65 includes/class-rpwa-widget.php:579
+msgid "Line spacing"
+msgstr "Межстрочный интервал"
+
+#: includes/class-rpwa-settings.php:66 includes/class-rpwa-widget.php:580
+msgid "Word spacing"
+msgstr "Интервал между словами"
+
+#: includes/class-rpwa-settings.php:67 includes/class-rpwa-widget.php:581
+msgid "Letter spacing"
+msgstr "Межбуквенный интервал"
+
+#: includes/class-rpwa-settings.php:68 includes/class-rpwa-widget.php:619
+msgid "White cursor"
+msgstr "Белый курсор"
+
+#: includes/class-rpwa-settings.php:69 includes/class-rpwa-widget.php:618
+msgid "Black cursor"
+msgstr "Чёрный курсор"
+
+#: includes/class-rpwa-settings.php:70 includes/class-rpwa-widget.php:638
+msgid "Stop animations"
+msgstr "Остановить анимацию"
+
+#: includes/class-rpwa-settings.php:71 includes/class-rpwa-widget.php:627
+msgid "Page zoom"
+msgstr "Масштаб страницы"
+
+#: includes/class-rpwa-settings.php:72 includes/class-rpwa-widget.php:636
+msgid "Readable font"
+msgstr "Удобочитаемый шрифт"
+
+#: includes/class-rpwa-settings.php:73 includes/class-rpwa-widget.php:644
+msgid "Image descriptions"
+msgstr "Описания изображений"
+
+#: includes/class-rpwa-settings.php:74 includes/class-rpwa-widget.php:640
+msgid "Highlight links"
+msgstr "Подсветка ссылок"
+
+#: includes/class-rpwa-settings.php:75 includes/class-rpwa-widget.php:642
+msgid "Highlight headings"
+msgstr "Подсветка заголовков"
+
+#: includes/class-rpwa-settings.php:76 includes/class-rpwa-widget.php:646
+msgid "Bionic reading"
+msgstr "Бионическое чтение"
+
+#: includes/class-rpwa-settings.php:77 includes/class-rpwa-widget.php:648
+msgid "Magnifier"
+msgstr "Лупа"
+
+#: includes/class-rpwa-settings.php:78 includes/class-rpwa-widget.php:650
+msgid "Reading focus"
+msgstr "Фокус чтения"
+
+#: includes/class-rpwa-settings.php:79 includes/class-rpwa-widget.php:316
+#: includes/class-rpwa-widget.php:652
+msgid "Virtual keyboard"
+msgstr "Виртуальная клавиатура"
+
+#: includes/class-rpwa-settings.php:86 includes/class-rpwa-widget.php:515
+msgid "Navigation"
+msgstr "Навигация"
+
+#: includes/class-rpwa-settings.php:87 includes/class-rpwa-widget.php:533
+msgid "Contrast & color"
+msgstr "Контрастность и цвет"
+
+#: includes/class-rpwa-settings.php:88 includes/class-rpwa-widget.php:562
+msgid "Content"
+msgstr "Контент"
+
+#: includes/class-rpwa-settings.php:95
+msgid "Automatic (page language)"
+msgstr "Автоматически (язык страницы)"
+
+#: includes/class-rpwa-settings.php:96
+msgid "Hebrew"
+msgstr "Иврит"
+
+#: includes/class-rpwa-settings.php:97
+msgid "English"
+msgstr "Английский"
+
+#: includes/class-rpwa-settings.php:98
+msgid "Arabic"
+msgstr "Арабский"
+
+#: includes/class-rpwa-settings.php:99
+msgid "Russian"
+msgstr "Русский"
+
+#: includes/class-rpwa-settings.php:100
+msgid "German"
+msgstr "Немецкий"
+
+#: includes/class-rpwa-settings.php:135
+msgid ""
+"Main color: that is not a valid color value, so it was not saved and the "
+"previous color was kept."
+msgstr ""
+"Основной цвет: это недопустимое значение цвета, поэтому оно не было "
+"сохранено, а предыдущий цвет сохранён."
+
+#: includes/class-rpwa-settings.php:137
+msgid ""
+"Main color: that color is too light for white text and too dark for black "
+"text, so the toolbar text could not stay readable on it. Choose a darker or "
+"a lighter color. The previous color was kept."
+msgstr ""
+"Основной цвет: этот цвет слишком светлый для белого текста и слишком тёмный "
+"для чёрного, поэтому текст панели не остался бы читаемым на нём. Выберите "
+"более тёмный или более светлый цвет. Предыдущий цвет сохранён."
+
+#: includes/class-rpwa-settings.php:193
+msgid "Statement details saved."
+msgstr "Данные заявления сохранены."
+
+#: includes/class-rpwa-settings.php:195
+msgid ""
+"A draft accessibility statement page was created. Review it, adjust the "
+"wording to match your website, and publish it."
+msgstr ""
+"Черновик страницы с заявлением о доступности создан. Просмотрите его, "
+"скорректируйте формулировки под ваш сайт и опубликуйте."
+
+#: includes/class-rpwa-settings.php:200
+msgid "Edit the draft page"
+msgstr "Редактировать черновик страницы"
+
+#: includes/class-rpwa-settings.php:204
+msgid "The statement page could not be created. Please try again."
+msgstr "Не удалось создать страницу заявления. Пожалуйста, попробуйте ещё раз."
+
+#: includes/class-rpwa-settings.php:207
+msgid ""
+"Contact email: that is not a valid email address, so nothing was generated "
+"and the previously saved address was kept. Correct the address and submit "
+"again."
+msgstr ""
+"Контактный e-mail: это недопустимый адрес электронной почты, поэтому ничего "
+"не было создано, а ранее сохранённый адрес оставлен. Исправьте адрес и "
+"отправьте снова."
+
+#: includes/class-rpwa-settings.php:272
+msgid "Rank+ - Website Accessibility"
+msgstr "Rank+ - Доступность сайта"
+
+#: includes/class-rpwa-settings.php:275
+msgid "Settings saved."
+msgstr "Настройки сохранены."
+
+#: includes/class-rpwa-settings.php:290
+msgid ""
+"Another Rank+ accessibility toolbar is already active on this site. Two "
+"floating toolbars will confuse visitors — please keep only one of them "
+"enabled."
+msgstr ""
+"На этом сайте уже активна другая панель доступности Rank+. Две плавающие "
+"панели запутают посетителей — пожалуйста, оставьте включённой только одну из "
+"них."
+
+#: includes/class-rpwa-settings.php:300
+msgid "Accessibility toolbar"
+msgstr "Панель доступности"
+
+#: includes/class-rpwa-settings.php:303
+msgid "Enable toolbar"
+msgstr "Включить панель"
+
+#: includes/class-rpwa-settings.php:307
+msgid "Show the floating accessibility button on the website"
+msgstr "Показывать плавающую кнопку доступности на сайте"
+
+#: includes/class-rpwa-settings.php:309
+msgid ""
+"Visitors can open the toolbar on any page and adapt the website to their "
+"needs."
+msgstr ""
+"Посетители могут открыть панель на любой странице и настроить сайт под свои "
+"потребности."
+
+#: includes/class-rpwa-settings.php:313
+msgid "Main color"
+msgstr "Основной цвет"
+
+#: includes/class-rpwa-settings.php:317
+msgid ""
+"The toolbar automatically switches its header and button text to white or "
+"black to stay legible on the color you pick. A mid-toned color that is "
+"readable with neither is not accepted — choose a clearly darker or clearly "
+"lighter one."
+msgstr ""
+"Панель автоматически переключает цвет текста заголовка и кнопок на белый или "
+"чёрный, чтобы он оставался читаемым на выбранном вами цвете. Цвет средней "
+"светлоты, нечитаемый ни с одним из них, не принимается — выберите заметно "
+"более тёмный или более светлый."
+
+#: includes/class-rpwa-settings.php:321
+msgid "Button position"
+msgstr "Положение кнопки"
+
+#: includes/class-rpwa-settings.php:324
+msgid "Left"
+msgstr "Слева"
+
+#: includes/class-rpwa-settings.php:325
+msgid "Right"
+msgstr "Справа"
+
+#: includes/class-rpwa-settings.php:327
+msgid ""
+"Pick the side that does not cover a chat or cart button. A menu link, a "
+"Gutenberg button or a page-builder button that links to #rpwa-accessibility "
+"opens the toolbar too."
+msgstr ""
+"Выберите сторону, где кнопка не закрывает чат или корзину. Панель также "
+"открывает ссылка в меню, кнопка Gutenberg или кнопка конструктора страниц, "
+"ведущая на #rpwa-accessibility."
+
+#: includes/class-rpwa-settings.php:331
+msgid "Accessibility statement page"
+msgstr "Страница заявления о доступности"
+
+#: includes/class-rpwa-settings.php:334
+msgid "— None —"
+msgstr "— Нет —"
+
+#: includes/class-rpwa-settings.php:349
+msgid ""
+"The page opened by the \"Accessibility statement\" link in the toolbar. You "
+"can generate one below. The link is shown to visitors only after the page is "
+"published."
+msgstr ""
+"Страница, открываемая по ссылке «Заявление о доступности» в панели. Её можно "
+"создать ниже. Ссылка отображается посетителям только после публикации "
+"страницы."
+
+#: includes/class-rpwa-settings.php:356
+msgid "Toolbar features"
+msgstr "Функции панели"
+
+#: includes/class-rpwa-settings.php:357
+msgid ""
+"You can hide individual features from the toolbar. By default all features "
+"are available."
+msgstr ""
+"Вы можете скрыть отдельные функции панели. По умолчанию доступны все функции."
+
+#: includes/class-rpwa-settings.php:373
+msgid "Language & behavior"
+msgstr "Язык и поведение"
+
+#: includes/class-rpwa-settings.php:376
+msgid "Reading & voice-command language"
+msgstr "Язык чтения и голосовых команд"
+
+#: includes/class-rpwa-settings.php:386
+msgid "Automatic form-field labels"
+msgstr "Автоматические подписи полей форм"
+
+#: includes/class-rpwa-settings.php:390
+msgid "Automatically add an aria-label to unlabeled form fields"
+msgstr "Автоматически добавлять aria-label полям форм без подписи"
+
+#: includes/class-rpwa-settings.php:392
+msgid ""
+"Any input, select, or textarea without a label or aria-label gets one "
+"automatically — derived from its linked label text, placeholder, title, or "
+"field name. Fields that are already labeled are never touched."
+msgstr ""
+"Каждое поле input, select или textarea без подписи или aria-label получает "
+"её автоматически — на основе связанного текста label, placeholder, title или "
+"имени поля. Поля, у которых уже есть подпись, не затрагиваются."
+
+#: includes/class-rpwa-settings.php:396
+msgid "Rank+ credit"
+msgstr "Упоминание Rank+"
+
+#: includes/class-rpwa-settings.php:400
+msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
+msgstr "Показывать небольшую ссылку «Powered by Rank+» в нижней части панели"
+
+#: includes/class-rpwa-settings.php:402
+msgid ""
+"This is a per-site choice — keep it on if you would like to support the "
+"plugin."
+msgstr ""
+"Настройка задаётся для каждого сайта отдельно — оставьте её включённой, если "
+"хотите поддержать плагин."
+
+#: includes/class-rpwa-settings.php:409
+msgid "Save settings"
+msgstr "Сохранить настройки"
+
+#: includes/class-rpwa-settings.php:414
+msgid "Accessibility statement generator"
+msgstr "Генератор заявления о доступности"
+
+#: includes/class-rpwa-settings.php:415
+msgid ""
+"Many accessibility regulations expect websites to publish an accessibility "
+"statement. Fill in your details, then create a draft page on this site or "
+"download the statement as an HTML file."
+msgstr ""
+"Многие нормативные требования к доступности предполагают публикацию на сайте "
+"заявления о доступности. Заполните данные, а затем создайте черновик "
+"страницы на этом сайте или скачайте заявление в виде HTML-файла."
+
+#: includes/class-rpwa-settings.php:421
+msgid "Organization / website name"
+msgstr "Название организации / сайта"
+
+#: includes/class-rpwa-settings.php:425
+msgid "Contact email"
+msgstr "Контактный email"
+
+#: includes/class-rpwa-settings.php:430
+msgid "Contact phone (optional)"
+msgstr "Контактный телефон (необязательно)"
+
+#: includes/class-rpwa-settings.php:434
+msgid "Applicable standard"
+msgstr "Применимый стандарт"
+
+#: includes/class-rpwa-settings.php:441
+msgid ""
+"Pick the regulation that applies to your region; the statement will "
+"reference the matching standard."
+msgstr ""
+"Выберите нормативный акт, действующий в вашем регионе; в заявлении будет "
+"указан соответствующий стандарт."
+
+#: includes/class-rpwa-settings.php:446
+msgid "Save details"
+msgstr "Сохранить данные"
+
+#: includes/class-rpwa-settings.php:447
+msgid "Create draft statement page"
+msgstr "Создать черновик страницы заявления"
+
+#: includes/class-rpwa-settings.php:448
+msgid "Download statement (HTML)"
+msgstr "Скачать заявление (HTML)"
+
+#: includes/class-rpwa-settings.php:450
+msgid ""
+"The generated text is a starting point, not legal advice — review it and "
+"adapt it to your website before publishing."
+msgstr ""
+"Сгенерированный текст — это отправная точка, а не юридическая консультация. "
+"Просмотрите его и адаптируйте под ваш сайт перед публикацией."
+
+#: includes/class-rpwa-settings.php:455
+msgid "From the makers of Rank+"
+msgstr "От создателей Rank+"
+
+#: includes/class-rpwa-settings.php:456
+msgid ""
+"This free plugin is built by the team behind Rank+ — the smart organic SEO "
+"platform. Rank+ runs your SEO for you: site audits, content, and ongoing "
+"optimization, all from one dashboard."
+msgstr ""
+"Этот бесплатный плагин создан командой Rank+ — умной платформы органического "
+"SEO. Rank+ ведёт ваше SEO за вас: аудиты сайта, контент и постоянная "
+"оптимизация — всё в одной панели управления."
+
+#: includes/class-rpwa-settings.php:459
+msgid "Discover Rank+"
+msgstr "Узнать больше о Rank+"
+
+#: includes/class-rpwa-statement.php:27
+msgid "General (WCAG 2.1 AA)"
+msgstr "Общий (WCAG 2.1 AA)"
+
+#: includes/class-rpwa-statement.php:28
+msgid "United States (ADA / Section 508)"
+msgstr "США (ADA / Section 508)"
+
+#: includes/class-rpwa-statement.php:29
+msgid "European Union (EN 301 549 / Web Accessibility Directive)"
+msgstr "Европейский союз (EN 301 549 / Директива о веб-доступности)"
+
+#: includes/class-rpwa-statement.php:30
+msgid "Germany (BITV 2.0 / BFSG)"
+msgstr "Германия (BITV 2.0 / BFSG)"
+
+#: includes/class-rpwa-statement.php:31
+msgid "United Kingdom (Equality Act 2010)"
+msgstr "Великобритания (Equality Act 2010)"
+
+#: includes/class-rpwa-statement.php:32
+msgid "Australia (Disability Discrimination Act)"
+msgstr "Австралия (Disability Discrimination Act)"
+
+#: includes/class-rpwa-statement.php:33
+msgid "Israel (IS 5568)"
+msgstr "Израиль (IS 5568)"
+
+#: includes/class-rpwa-statement.php:40
+msgid ""
+"This is the conformance level referenced by most website accessibility "
+"regulations worldwide."
+msgstr ""
+"Это уровень соответствия, на который ссылается большинство нормативных "
+"требований к доступности сайтов по всему миру."
+
+#: includes/class-rpwa-statement.php:41
+msgid ""
+"WCAG 2.1 AA is the standard commonly used to assess website accessibility "
+"under the Americans with Disabilities Act (ADA) and Section 508 of the "
+"Rehabilitation Act in the United States."
+msgstr ""
+"WCAG 2.1 AA — стандарт, обычно используемый для оценки доступности веб-"
+"сайтов в рамках закона Americans with Disabilities Act (ADA) и Section 508 "
+"закона о реабилитации в США."
+
+#: includes/class-rpwa-statement.php:42
+msgid ""
+"WCAG 2.1 AA is the basis of EN 301 549, the standard referenced by the "
+"European Web Accessibility Directive and the European Accessibility Act."
+msgstr ""
+"WCAG 2.1 AA лежит в основе EN 301 549 — стандарта, на который ссылаются "
+"Европейская директива о веб-доступности и Европейский акт о доступности "
+"(European Accessibility Act)."
+
+#: includes/class-rpwa-statement.php:43
+msgid ""
+"WCAG 2.1 AA is the basis of BITV 2.0 and of the accessibility requirements "
+"of the Barrierefreiheitsstärkungsgesetz (BFSG) in Germany."
+msgstr ""
+"WCAG 2.1 AA лежит в основе BITV 2.0 и требований к доступности закона "
+"Barrierefreiheitsstärkungsgesetz (BFSG) в Германии."
+
+#: includes/class-rpwa-statement.php:44
+msgid ""
+"WCAG 2.1 AA is the standard used to assess website accessibility under the "
+"Equality Act 2010 in the United Kingdom."
+msgstr ""
+"WCAG 2.1 AA — стандарт, используемый для оценки доступности сайтов в рамках "
+"закона Equality Act 2010 в Великобритании."
+
+#: includes/class-rpwa-statement.php:45
+msgid ""
+"WCAG 2.1 AA is the standard referenced under the Disability Discrimination "
+"Act 1992 in Australia."
+msgstr ""
+"WCAG 2.1 AA — стандарт, на который ссылается закон Disability Discrimination "
+"Act 1992 в Австралии."
+
+#: includes/class-rpwa-statement.php:46
+msgid ""
+"WCAG 2.1 AA is the basis of the Israeli Standard (IS) 5568 for internet "
+"content accessibility."
+msgstr ""
+"WCAG 2.1 AA лежит в основе израильского стандарта IS 5568 о доступности "
+"интернет-контента."
+
+#: includes/class-rpwa-statement.php:54
+msgid "You are not allowed to do that."
+msgstr "У вас нет прав для этого действия."
+
+#: includes/class-rpwa-statement.php:111 includes/class-rpwa-statement.php:227
+msgid "Accessibility Statement"
+msgstr "Заявление о доступности"
+
+#. translators: %s: organization or website name.
+#: includes/class-rpwa-statement.php:164
+#, php-format
+msgid ""
+"%s is committed to making its website accessible to as many people as "
+"possible, including people with disabilities, and to providing an equal and "
+"dignified browsing experience for all visitors."
+msgstr ""
+"%s стремится сделать свой сайт доступным для как можно большего числа людей, "
+"включая людей с инвалидностью, и обеспечить всем посетителям равные и "
+"достойные условия просмотра."
+
+#: includes/class-rpwa-statement.php:168
+msgid "Conformance standard"
+msgstr "Стандарт соответствия"
+
+#: includes/class-rpwa-statement.php:169
+msgid ""
+"We aim for this website to conform to the Web Content Accessibility "
+"Guidelines (WCAG) 2.1 at Level AA."
+msgstr ""
+"Мы стремимся к тому, чтобы этот сайт соответствовал Руководству по "
+"обеспечению доступности веб-контента (WCAG) 2.1 на уровне AA."
+
+#: includes/class-rpwa-statement.php:172
+msgid "Accessibility features on this website"
+msgstr "Функции доступности на этом сайте"
+
+#: includes/class-rpwa-statement.php:173
+msgid ""
+"The website offers an accessibility toolbar that lets visitors adjust the "
+"presentation to their needs, including:"
+msgstr ""
+"На сайте есть панель доступности, позволяющая посетителям настроить "
+"отображение под свои потребности, в том числе:"
+
+#: includes/class-rpwa-statement.php:176
+msgid "Enlarging text and zooming the page"
+msgstr "Увеличение текста и масштабирование страницы"
+
+#: includes/class-rpwa-statement.php:177
+msgid ""
+"High-contrast, dark, light, and monochrome color modes, plus color-blindness "
+"filters"
+msgstr ""
+"Высококонтрастный, тёмный, светлый и монохромный цветовые режимы, а также "
+"фильтры для людей с нарушениями цветовосприятия"
+
+#: includes/class-rpwa-statement.php:178
+msgid "Adjustable line, word, and letter spacing and a readable font"
+msgstr ""
+"Настраиваемые межстрочный, межсловный и межбуквенный интервалы и "
+"удобочитаемый шрифт"
+
+#: includes/class-rpwa-statement.php:179
+msgid ""
+"Enhanced keyboard navigation, a skip-to-content link, and screen-reader "
+"support"
+msgstr ""
+"Улучшенная навигация с клавиатуры, ссылка «Перейти к содержимому» и "
+"поддержка программ чтения с экрана"
+
+#: includes/class-rpwa-statement.php:180
+msgid "Reading aloud of page text and voice commands (in supported browsers)"
+msgstr ""
+"Чтение текста страницы вслух и голосовые команды (в поддерживаемых браузерах)"
+
+#: includes/class-rpwa-statement.php:181
+msgid ""
+"Stopping animations, highlighting links and headings, a reading mask, and a "
+"screen magnifier"
+msgstr ""
+"Остановка анимации, подсветка ссылок и заголовков, маска для чтения и "
+"экранная лупа"
+
+#: includes/class-rpwa-statement.php:188
+msgid "Limitations"
+msgstr "Ограничения"
+
+#: includes/class-rpwa-statement.php:189
+msgid ""
+"Despite our efforts, some parts of the website may not yet be fully "
+"accessible. We keep working to improve accessibility on an ongoing basis."
+msgstr ""
+"Несмотря на наши усилия, некоторые части сайта могут быть ещё не полностью "
+"доступны. Мы постоянно работаем над улучшением доступности."
+
+#: includes/class-rpwa-statement.php:191
+msgid "Feedback and contact"
+msgstr "Обратная связь и контакты"
+
+#: includes/class-rpwa-statement.php:193
+msgid ""
+"If you encounter an accessibility barrier on this website, or need "
+"information in an accessible format, please contact us and we will make "
+"every effort to help:"
+msgstr ""
+"Если вы столкнулись с барьером доступности на этом сайте или вам нужна "
+"информация в доступном формате, пожалуйста, свяжитесь с нами, и мы приложим "
+"все усилия, чтобы помочь:"
+
+#: includes/class-rpwa-statement.php:196
+msgid "Email:"
+msgstr "Email:"
+
+#: includes/class-rpwa-statement.php:199
+msgid "Phone:"
+msgstr "Телефон:"
+
+#: includes/class-rpwa-statement.php:203
+msgid ""
+"If you encounter an accessibility barrier on this website, or need "
+"information in an accessible format, you can reach us through the contact "
+"options published on this website and we will make every effort to help."
+msgstr ""
+"Если вы столкнулись с барьером доступности на этом сайте или вам нужна "
+"информация в доступном формате, вы можете связаться с нами через контактные "
+"данные, опубликованные на этом сайте, и мы сделаем всё возможное, чтобы "
+"помочь."
+
+#. translators: %s: localized date.
+#: includes/class-rpwa-statement.php:208
+#, php-format
+msgid "This statement was last updated on %s."
+msgstr "Последнее обновление этого заявления: %s."
+
+#: includes/class-rpwa-widget.php:315
+msgid "Image has no description"
+msgstr "У изображения нет описания"
+
+#: includes/class-rpwa-widget.php:317
+msgid "On"
+msgstr "Вкл."
+
+#: includes/class-rpwa-widget.php:318
+msgid "Off"
+msgstr "Выкл."
+
+#: includes/class-rpwa-widget.php:319
+msgid "Click any text to hear it read aloud"
+msgstr "Нажмите на любой текст, чтобы прослушать его"
+
+#: includes/class-rpwa-widget.php:320
+msgid "Pause"
+msgstr "Пауза"
+
+#: includes/class-rpwa-widget.php:321
+msgid "Stop"
+msgstr "Стоп"
+
+#: includes/class-rpwa-widget.php:322
+msgid "Resume"
+msgstr "Продолжить"
+
+#: includes/class-rpwa-widget.php:323
+msgid ""
+"This device has no voice for this language, so the text cannot be read aloud."
+msgstr ""
+"На этом устройстве нет голоса для этого языка, поэтому текст нельзя "
+"прочитать вслух."
+
+#: includes/class-rpwa-widget.php:324
+msgid "Text-to-speech is not supported in this browser"
+msgstr "Синтез речи не поддерживается в этом браузере"
+
+#: includes/class-rpwa-widget.php:325
+msgid "Voice commands are not supported in this browser"
+msgstr "Голосовые команды не поддерживаются в этом браузере"
+
+#: includes/class-rpwa-widget.php:326
+msgid "Voice commands are listening"
+msgstr "Голосовые команды слушают"
+
+#: includes/class-rpwa-widget.php:327
+msgid "Voice commands stopped"
+msgstr "Голосовые команды остановлены"
+
+#: includes/class-rpwa-widget.php:328
+msgid "Re-enable accessibility"
+msgstr "Снова включить доступность"
+
+#: includes/class-rpwa-widget.php:329
+msgid "Turn off the accessibility toolbar on this site?"
+msgstr "Отключить панель доступности на этом сайте?"
+
+#: includes/class-rpwa-widget.php:331
+msgid "Close"
+msgstr "Закрыть"
+
+#: includes/class-rpwa-widget.php:332
+msgid "Switch keyboard language"
+msgstr "Сменить язык клавиатуры"
+
+#: includes/class-rpwa-widget.php:333
+msgid "Capital letters"
+msgstr "Заглавные буквы"
+
+#: includes/class-rpwa-widget.php:334
+msgid "Space"
+msgstr "Пробел"
+
+#: includes/class-rpwa-widget.php:335
+msgid "Backspace"
+msgstr "Backspace"
+
+#: includes/class-rpwa-widget.php:336
+msgid "Enter"
+msgstr "Enter"
+
+#: includes/class-rpwa-widget.php:353
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+#: includes/class-rpwa-widget.php:489
+msgid "Open accessibility menu"
+msgstr "Открыть меню доступности"
+
+#: includes/class-rpwa-widget.php:505
+msgid "Accessibility settings"
+msgstr "Настройки доступности"
+
+#: includes/class-rpwa-widget.php:507
+msgid "Close accessibility menu"
+msgstr "Закрыть меню доступности"
+
+#: includes/class-rpwa-widget.php:522
+msgid "Smart navigation"
+msgstr "Умная навигация"
+
+#: includes/class-rpwa-widget.php:569
+msgid "Decrease text size"
+msgstr "Уменьшить размер текста"
+
+#: includes/class-rpwa-widget.php:569
+msgid "A-"
+msgstr "А-"
+
+#: includes/class-rpwa-widget.php:571
+msgid "Reset text size"
+msgstr "Сбросить размер текста"
+
+#: includes/class-rpwa-widget.php:573
+msgid "Increase text size"
+msgstr "Увеличить размер текста"
+
+#: includes/class-rpwa-widget.php:573
+msgid "A+"
+msgstr "А+"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:606
+#, php-format
+msgid "Decrease %s"
+msgstr "Уменьшить %s"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:609
+#, php-format
+msgid "Reset %s"
+msgstr "Сбросить %s"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:612
+#, php-format
+msgid "Increase %s"
+msgstr "Увеличить %s"
+
+#: includes/class-rpwa-widget.php:629
+msgid "Decrease zoom"
+msgstr "Уменьшить масштаб"
+
+#: includes/class-rpwa-widget.php:630
+msgid "Reset zoom"
+msgstr "Сбросить масштаб"
+
+#: includes/class-rpwa-widget.php:631
+msgid "Increase zoom"
+msgstr "Увеличить масштаб"
+
+#: includes/class-rpwa-widget.php:660
+msgid "Reset all settings"
+msgstr "Сбросить все настройки"
+
+#: includes/class-rpwa-widget.php:662
+msgid "Turn off accessibility toolbar"
+msgstr "Отключить панель доступности"
+
+#: includes/class-rpwa-widget.php:664
+msgid "Accessibility statement"
+msgstr "Заявление о доступности"
+
+#. translators: %s: the Rank+ brand name (do not translate it).
+#: includes/class-rpwa-widget.php:672
+#, php-format
+msgid "Powered by %s — smart organic SEO"
+msgstr "Работает на %s — умное органическое SEO-продвижение"
+
+#: website-accessibility-by-rankplus.php:196
+msgid "Settings"
+msgstr "Настройки"

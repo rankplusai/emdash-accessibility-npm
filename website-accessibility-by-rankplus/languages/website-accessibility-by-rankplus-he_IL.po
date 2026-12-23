@@ -1,0 +1,855 @@
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 17:30+0200\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
+msgid "Is Rank+ - Website Accessibility working well for you?"
+msgstr "Rank+ - נגישות אתרים עובד לך טוב?"
+
+#: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
+msgid ""
+"A short review on WordPress.org helps other site owners find it. It takes "
+"about a minute."
+msgstr ""
+"ביקורת קצרה ב-WordPress.org עוזרת לבעלי אתרים אחרים למצוא את התוסף. זה לוקח "
+"בערך דקה."
+
+#: includes/class-rpwa-review.php:119 includes/class-rpwa-review.php:142
+msgid "Rate on WordPress.org"
+msgstr "דרגו ב-WordPress.org"
+
+#: includes/class-rpwa-review.php:119 includes/class-rpwa-review.php:142
+#: includes/class-rpwa-review.php:178
+msgid "(opens in a new tab)"
+msgstr "(נפתח בכרטיסייה חדשה)"
+
+#: includes/class-rpwa-review.php:120
+msgid "Maybe later"
+msgstr "אולי אחר כך"
+
+#: includes/class-rpwa-review.php:121 includes/class-rpwa-review.php:143
+msgid "I already did"
+msgstr "כבר דירגתי"
+
+#: includes/class-rpwa-review.php:122 includes/class-rpwa-review.php:144
+msgid "Don't ask again"
+msgstr "אל תשאלו שוב"
+
+#: includes/class-rpwa-review.php:153
+msgid "You are not allowed to do this."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#: includes/class-rpwa-review.php:177
+msgid "Rate this plugin"
+msgstr "דרגו את התוסף"
+
+#. translators: %s: link to the plugin's review page on WordPress.org.
+#: includes/class-rpwa-review.php:196
+#, php-format
+msgid "Finding this plugin useful? Please %s on WordPress.org."
+msgstr "התוסף עוזר לך? נשמח אם %s ב-WordPress.org."
+
+#: includes/class-rpwa-review.php:198
+msgid "leave a review"
+msgstr "תכתבו ביקורת"
+
+#: includes/class-rpwa-settings.php:24 includes/class-rpwa-settings.php:25
+#: includes/class-rpwa-widget.php:491
+msgid "Accessibility"
+msgstr "נגישות"
+
+#: includes/class-rpwa-settings.php:49 includes/class-rpwa-widget.php:520
+msgid "Highlight hidden elements"
+msgstr "הדגשת רכיבים מוסתרים"
+
+#: includes/class-rpwa-settings.php:50 includes/class-rpwa-widget.php:518
+msgid "Keyboard navigation"
+msgstr "ניווט מקלדת"
+
+#: includes/class-rpwa-settings.php:51
+msgid "Smart navigation (number keys)"
+msgstr "ניווט חכם (מקשי ספרות)"
+
+#: includes/class-rpwa-settings.php:52 includes/class-rpwa-widget.php:524
+msgid "Text reader"
+msgstr "הקראת טקסט"
+
+#: includes/class-rpwa-settings.php:53 includes/class-rpwa-widget.php:526
+msgid "Voice commands"
+msgstr "פקודות קוליות"
+
+#: includes/class-rpwa-settings.php:54 includes/class-rpwa-widget.php:537
+msgid "High contrast"
+msgstr "ניגודיות גבוהה"
+
+#: includes/class-rpwa-settings.php:55 includes/class-rpwa-widget.php:538
+msgid "Dark contrast"
+msgstr "ניגודיות כהה"
+
+#: includes/class-rpwa-settings.php:56 includes/class-rpwa-widget.php:539
+msgid "Light contrast"
+msgstr "ניגודיות בהירה"
+
+#: includes/class-rpwa-settings.php:57 includes/class-rpwa-widget.php:540
+msgid "Monochrome"
+msgstr "מונוכרום"
+
+#: includes/class-rpwa-settings.php:58 includes/class-rpwa-widget.php:541
+msgid "Low saturation"
+msgstr "רוויה נמוכה"
+
+#: includes/class-rpwa-settings.php:59 includes/class-rpwa-widget.php:542
+msgid "High saturation"
+msgstr "רוויה גבוהה"
+
+#: includes/class-rpwa-settings.php:60 includes/class-rpwa-widget.php:549
+msgid "Protanopia"
+msgstr "פרוטנופיה"
+
+#: includes/class-rpwa-settings.php:61 includes/class-rpwa-widget.php:550
+msgid "Deuteranopia"
+msgstr "דויטרנופיה"
+
+#: includes/class-rpwa-settings.php:62 includes/class-rpwa-widget.php:551
+msgid "Tritanopia"
+msgstr "טריטנופיה"
+
+#: includes/class-rpwa-settings.php:63 includes/class-rpwa-widget.php:552
+msgid "Achromatopsia"
+msgstr "אכרומטופסיה"
+
+#: includes/class-rpwa-settings.php:64 includes/class-rpwa-widget.php:566
+msgid "Text size"
+msgstr "גודל טקסט"
+
+#: includes/class-rpwa-settings.php:65 includes/class-rpwa-widget.php:579
+msgid "Line spacing"
+msgstr "מרווח שורות"
+
+#: includes/class-rpwa-settings.php:66 includes/class-rpwa-widget.php:580
+msgid "Word spacing"
+msgstr "מרווח מילים"
+
+#: includes/class-rpwa-settings.php:67 includes/class-rpwa-widget.php:581
+msgid "Letter spacing"
+msgstr "מרווח אותיות"
+
+#: includes/class-rpwa-settings.php:68 includes/class-rpwa-widget.php:619
+msgid "White cursor"
+msgstr "סמן עכבר לבן"
+
+#: includes/class-rpwa-settings.php:69 includes/class-rpwa-widget.php:618
+msgid "Black cursor"
+msgstr "סמן עכבר שחור"
+
+#: includes/class-rpwa-settings.php:70 includes/class-rpwa-widget.php:638
+msgid "Stop animations"
+msgstr "עצירת אנימציות"
+
+#: includes/class-rpwa-settings.php:71 includes/class-rpwa-widget.php:627
+msgid "Page zoom"
+msgstr "הגדלת תצוגה"
+
+#: includes/class-rpwa-settings.php:72 includes/class-rpwa-widget.php:636
+msgid "Readable font"
+msgstr "גופן קריא"
+
+#: includes/class-rpwa-settings.php:73 includes/class-rpwa-widget.php:644
+msgid "Image descriptions"
+msgstr "תיאורי תמונות"
+
+#: includes/class-rpwa-settings.php:74 includes/class-rpwa-widget.php:640
+msgid "Highlight links"
+msgstr "הדגשת קישורים"
+
+#: includes/class-rpwa-settings.php:75 includes/class-rpwa-widget.php:642
+msgid "Highlight headings"
+msgstr "הדגשת כותרות"
+
+#: includes/class-rpwa-settings.php:76 includes/class-rpwa-widget.php:646
+msgid "Bionic reading"
+msgstr "קריאה ביונית"
+
+#: includes/class-rpwa-settings.php:77 includes/class-rpwa-widget.php:648
+msgid "Magnifier"
+msgstr "זכוכית מגדלת"
+
+#: includes/class-rpwa-settings.php:78 includes/class-rpwa-widget.php:650
+msgid "Reading focus"
+msgstr "פוקוס קריאה"
+
+#: includes/class-rpwa-settings.php:79 includes/class-rpwa-widget.php:316
+#: includes/class-rpwa-widget.php:652
+msgid "Virtual keyboard"
+msgstr "מקלדת וירטואלית"
+
+#: includes/class-rpwa-settings.php:86 includes/class-rpwa-widget.php:515
+msgid "Navigation"
+msgstr "ניווט"
+
+#: includes/class-rpwa-settings.php:87 includes/class-rpwa-widget.php:533
+msgid "Contrast & color"
+msgstr "ניגודיות וצבע"
+
+#: includes/class-rpwa-settings.php:88 includes/class-rpwa-widget.php:562
+msgid "Content"
+msgstr "תוכן"
+
+#: includes/class-rpwa-settings.php:95
+msgid "Automatic (page language)"
+msgstr "אוטומטי (לפי שפת העמוד)"
+
+#: includes/class-rpwa-settings.php:96
+msgid "Hebrew"
+msgstr "עברית"
+
+#: includes/class-rpwa-settings.php:97
+msgid "English"
+msgstr "אנגלית"
+
+#: includes/class-rpwa-settings.php:98
+msgid "Arabic"
+msgstr "ערבית"
+
+#: includes/class-rpwa-settings.php:99
+msgid "Russian"
+msgstr "רוסית"
+
+#: includes/class-rpwa-settings.php:100
+msgid "German"
+msgstr "גרמנית"
+
+#: includes/class-rpwa-settings.php:135
+msgid ""
+"Main color: that is not a valid color value, so it was not saved and the "
+"previous color was kept."
+msgstr "צבע ראשי: זה אינו ערך צבע תקין, ולכן הוא לא נשמר והצבע הקודם נשמר."
+
+#: includes/class-rpwa-settings.php:137
+msgid ""
+"Main color: that color is too light for white text and too dark for black "
+"text, so the toolbar text could not stay readable on it. Choose a darker or "
+"a lighter color. The previous color was kept."
+msgstr ""
+"צבע ראשי: הצבע בהיר מדי לטקסט לבן וכהה מדי לטקסט שחור, ולכן הטקסט בסרגל לא "
+"היה נשאר קריא עליו. בחרו צבע כהה יותר או בהיר יותר. הצבע הקודם נשמר."
+
+#: includes/class-rpwa-settings.php:193
+msgid "Statement details saved."
+msgstr "פרטי ההצהרה נשמרו."
+
+#: includes/class-rpwa-settings.php:195
+msgid ""
+"A draft accessibility statement page was created. Review it, adjust the "
+"wording to match your website, and publish it."
+msgstr ""
+"נוצר עמוד טיוטה להצהרת נגישות. עברו עליו, התאימו את הנוסח לאתר שלכם ופרסמו "
+"אותו."
+
+#: includes/class-rpwa-settings.php:200
+msgid "Edit the draft page"
+msgstr "עריכת עמוד הטיוטה"
+
+#: includes/class-rpwa-settings.php:204
+msgid "The statement page could not be created. Please try again."
+msgstr "לא ניתן היה ליצור את עמוד ההצהרה. אנא נסו שוב."
+
+#: includes/class-rpwa-settings.php:207
+msgid ""
+"Contact email: that is not a valid email address, so nothing was generated "
+"and the previously saved address was kept. Correct the address and submit "
+"again."
+msgstr ""
+"דוא\"ל ליצירת קשר: זו אינה כתובת דוא\"ל תקינה, ולכן לא נוצר דבר והכתובת "
+"שנשמרה קודם נשמרה. תקנו את הכתובת ושלחו שוב."
+
+#: includes/class-rpwa-settings.php:272
+msgid "Rank+ - Website Accessibility"
+msgstr "Rank+ - נגישות אתרים"
+
+#: includes/class-rpwa-settings.php:275
+msgid "Settings saved."
+msgstr "ההגדרות נשמרו בהצלחה."
+
+#: includes/class-rpwa-settings.php:290
+msgid ""
+"Another Rank+ accessibility toolbar is already active on this site. Two "
+"floating toolbars will confuse visitors — please keep only one of them "
+"enabled."
+msgstr ""
+"סרגל נגישות נוסף של Rank+ כבר פעיל באתר זה. שני סרגלים צפים יבלבלו את "
+"המבקרים — אנא השאירו רק אחד מהם פעיל."
+
+#: includes/class-rpwa-settings.php:300
+msgid "Accessibility toolbar"
+msgstr "סרגל נגישות"
+
+#: includes/class-rpwa-settings.php:303
+msgid "Enable toolbar"
+msgstr "הפעלת הסרגל"
+
+#: includes/class-rpwa-settings.php:307
+msgid "Show the floating accessibility button on the website"
+msgstr "הצג כפתור נגישות צף באתר"
+
+#: includes/class-rpwa-settings.php:309
+msgid ""
+"Visitors can open the toolbar on any page and adapt the website to their "
+"needs."
+msgstr "המבקרים יכולים לפתוח את הסרגל בכל עמוד ולהתאים את האתר לצורכיהם."
+
+#: includes/class-rpwa-settings.php:313
+msgid "Main color"
+msgstr "צבע ראשי"
+
+#: includes/class-rpwa-settings.php:317
+msgid ""
+"The toolbar automatically switches its header and button text to white or "
+"black to stay legible on the color you pick. A mid-toned color that is "
+"readable with neither is not accepted — choose a clearly darker or clearly "
+"lighter one."
+msgstr ""
+"סרגל הנגישות מחליף אוטומטית את צבע הטקסט בכותרת ובכפתורים ללבן או לשחור כדי "
+"להישאר קריא על הצבע שבחרתם. צבע בגוון ביניים שאינו קריא עם אף אחד מהם אינו "
+"מתקבל — בחרו גוון כהה יותר או בהיר יותר באופן ברור."
+
+#: includes/class-rpwa-settings.php:321
+msgid "Button position"
+msgstr "מיקום הכפתור"
+
+#: includes/class-rpwa-settings.php:324
+msgid "Left"
+msgstr "שמאל"
+
+#: includes/class-rpwa-settings.php:325
+msgid "Right"
+msgstr "ימין"
+
+#: includes/class-rpwa-settings.php:327
+msgid ""
+"Pick the side that does not cover a chat or cart button. A menu link, a "
+"Gutenberg button or a page-builder button that links to #rpwa-accessibility "
+"opens the toolbar too."
+msgstr ""
+"בחרו את הצד שלא מסתיר כפתור צ'אט או עגלה. גם קישור בתפריט, כפתור של גוטנברג "
+"או כפתור של בונה עמודים שמפנה אל ‎#rpwa-accessibility פותח את סרגל הנגישות."
+
+#: includes/class-rpwa-settings.php:331
+msgid "Accessibility statement page"
+msgstr "עמוד הצהרת נגישות"
+
+#: includes/class-rpwa-settings.php:334
+msgid "— None —"
+msgstr "— ללא —"
+
+#: includes/class-rpwa-settings.php:349
+msgid ""
+"The page opened by the \"Accessibility statement\" link in the toolbar. You "
+"can generate one below. The link is shown to visitors only after the page is "
+"published."
+msgstr ""
+"העמוד שייפתח בלחיצה על \"הצהרת נגישות\" בסרגל הנגישות. ניתן ליצור עמוד כזה "
+"באמצעות המחולל שבהמשך. הקישור מוצג למבקרים רק לאחר פרסום העמוד."
+
+#: includes/class-rpwa-settings.php:356
+msgid "Toolbar features"
+msgstr "תכונות הסרגל"
+
+#: includes/class-rpwa-settings.php:357
+msgid ""
+"You can hide individual features from the toolbar. By default all features "
+"are available."
+msgstr "ניתן להסתיר תכונות מסוימות מהסרגל. ברירת המחדל היא שכל התכונות פעילות."
+
+#: includes/class-rpwa-settings.php:373
+msgid "Language & behavior"
+msgstr "שפה והתנהגות"
+
+#: includes/class-rpwa-settings.php:376
+msgid "Reading & voice-command language"
+msgstr "שפת הקראה ופקודות"
+
+#: includes/class-rpwa-settings.php:386
+msgid "Automatic form-field labels"
+msgstr "תיוג שדות טופס אוטומטי"
+
+#: includes/class-rpwa-settings.php:390
+msgid "Automatically add an aria-label to unlabeled form fields"
+msgstr "הוסף aria-label אוטומטית לשדות טופס לא מתויגים"
+
+#: includes/class-rpwa-settings.php:392
+msgid ""
+"Any input, select, or textarea without a label or aria-label gets one "
+"automatically — derived from its linked label text, placeholder, title, or "
+"field name. Fields that are already labeled are never touched."
+msgstr ""
+"כל שדה input,‏ select או textarea ללא label או aria-label מקבל אחד אוטומטית — "
+"הנגזר מטקסט ה-label המקושר, placeholder,‏ title או שם השדה. שדות שכבר מתויגים "
+"אינם מושפעים לעולם."
+
+#: includes/class-rpwa-settings.php:396
+msgid "Rank+ credit"
+msgstr "קרדיט Rank+"
+
+#: includes/class-rpwa-settings.php:400
+msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
+msgstr "הצג קישור קטן \"מופעל ע״י Rank+\" בתחתית הסרגל"
+
+#: includes/class-rpwa-settings.php:402
+msgid ""
+"This is a per-site choice — keep it on if you would like to support the "
+"plugin."
+msgstr "זוהי בחירה נפרדת לכל אתר — השאירו אותה פעילה אם תרצו לתמוך בתוסף."
+
+#: includes/class-rpwa-settings.php:409
+msgid "Save settings"
+msgstr "שמירת הגדרות"
+
+#: includes/class-rpwa-settings.php:414
+msgid "Accessibility statement generator"
+msgstr "מחולל הצהרת נגישות"
+
+#: includes/class-rpwa-settings.php:415
+msgid ""
+"Many accessibility regulations expect websites to publish an accessibility "
+"statement. Fill in your details, then create a draft page on this site or "
+"download the statement as an HTML file."
+msgstr ""
+"תקנות נגישות רבות מצפות מאתרים לפרסם הצהרת נגישות. מלאו את הפרטים, ולאחר מכן "
+"צרו עמוד טיוטה באתר זה או הורידו את ההצהרה כקובץ HTML."
+
+#: includes/class-rpwa-settings.php:421
+msgid "Organization / website name"
+msgstr "שם הארגון / האתר"
+
+#: includes/class-rpwa-settings.php:425
+msgid "Contact email"
+msgstr "אימייל ליצירת קשר"
+
+#: includes/class-rpwa-settings.php:430
+msgid "Contact phone (optional)"
+msgstr "טלפון ליצירת קשר (אופציונלי)"
+
+#: includes/class-rpwa-settings.php:434
+msgid "Applicable standard"
+msgstr "התקן הרלוונטי"
+
+#: includes/class-rpwa-settings.php:441
+msgid ""
+"Pick the regulation that applies to your region; the statement will "
+"reference the matching standard."
+msgstr "בחרו את הרגולציה החלה על האזור שלכם; ההצהרה תפנה לתקן המתאים."
+
+#: includes/class-rpwa-settings.php:446
+msgid "Save details"
+msgstr "שמירת פרטים"
+
+#: includes/class-rpwa-settings.php:447
+msgid "Create draft statement page"
+msgstr "יצירת עמוד טיוטה להצהרה"
+
+#: includes/class-rpwa-settings.php:448
+msgid "Download statement (HTML)"
+msgstr "הורדת ההצהרה (HTML)"
+
+#: includes/class-rpwa-settings.php:450
+msgid ""
+"The generated text is a starting point, not legal advice — review it and "
+"adapt it to your website before publishing."
+msgstr ""
+"הטקסט שנוצר הוא נקודת פתיחה בלבד ואינו ייעוץ משפטי — עברו עליו והתאימו אותו "
+"לאתר שלכם לפני הפרסום."
+
+#: includes/class-rpwa-settings.php:455
+msgid "From the makers of Rank+"
+msgstr "מבית היוצרים של Rank+"
+
+#: includes/class-rpwa-settings.php:456
+msgid ""
+"This free plugin is built by the team behind Rank+ — the smart organic SEO "
+"platform. Rank+ runs your SEO for you: site audits, content, and ongoing "
+"optimization, all from one dashboard."
+msgstr ""
+"התוסף החינמי הזה נבנה על ידי הצוות שמאחורי Rank+ — פלטפורמת הקידום האורגני "
+"החכם. Rank+ מנהל עבורכם את הקידום: סריקות אתר, תוכן ואופטימיזציה שוטפת — "
+"הכול מלוח בקרה אחד."
+
+#: includes/class-rpwa-settings.php:459
+msgid "Discover Rank+"
+msgstr "הכירו את Rank+"
+
+#: includes/class-rpwa-statement.php:27
+msgid "General (WCAG 2.1 AA)"
+msgstr "כללי (WCAG 2.1 AA)"
+
+#: includes/class-rpwa-statement.php:28
+msgid "United States (ADA / Section 508)"
+msgstr "ארצות הברית (ADA / Section 508)"
+
+#: includes/class-rpwa-statement.php:29
+msgid "European Union (EN 301 549 / Web Accessibility Directive)"
+msgstr "האיחוד האירופי (EN 301 549 / דירקטיבת נגישות האינטרנט)"
+
+#: includes/class-rpwa-statement.php:30
+msgid "Germany (BITV 2.0 / BFSG)"
+msgstr "גרמניה (BITV 2.0 / BFSG)"
+
+#: includes/class-rpwa-statement.php:31
+msgid "United Kingdom (Equality Act 2010)"
+msgstr "בריטניה (Equality Act 2010)"
+
+#: includes/class-rpwa-statement.php:32
+msgid "Australia (Disability Discrimination Act)"
+msgstr "אוסטרליה (Disability Discrimination Act)"
+
+#: includes/class-rpwa-statement.php:33
+msgid "Israel (IS 5568)"
+msgstr "ישראל (ת״י 5568)"
+
+#: includes/class-rpwa-statement.php:40
+msgid ""
+"This is the conformance level referenced by most website accessibility "
+"regulations worldwide."
+msgstr "זוהי רמת התאימות שאליה מפנות מרבית תקנות נגישות האתרים בעולם."
+
+#: includes/class-rpwa-statement.php:41
+msgid ""
+"WCAG 2.1 AA is the standard commonly used to assess website accessibility "
+"under the Americans with Disabilities Act (ADA) and Section 508 of the "
+"Rehabilitation Act in the United States."
+msgstr ""
+"WCAG 2.1 AA הוא התקן המקובל להערכת נגישות אתרים לפי חוק ה-ADA (Americans "
+"with Disabilities Act) ו-Section 508 בארצות הברית."
+
+#: includes/class-rpwa-statement.php:42
+msgid ""
+"WCAG 2.1 AA is the basis of EN 301 549, the standard referenced by the "
+"European Web Accessibility Directive and the European Accessibility Act."
+msgstr ""
+"WCAG 2.1 AA הוא הבסיס לתקן EN 301 549, התקן שאליו מפנות דירקטיבת נגישות "
+"האינטרנט האירופית וה-European Accessibility Act."
+
+#: includes/class-rpwa-statement.php:43
+msgid ""
+"WCAG 2.1 AA is the basis of BITV 2.0 and of the accessibility requirements "
+"of the Barrierefreiheitsstärkungsgesetz (BFSG) in Germany."
+msgstr ""
+"WCAG 2.1 AA הוא הבסיס ל-BITV 2.0 ולדרישות הנגישות של חוק ה-BFSG‏ "
+"(Barrierefreiheitsstärkungsgesetz) בגרמניה."
+
+#: includes/class-rpwa-statement.php:44
+msgid ""
+"WCAG 2.1 AA is the standard used to assess website accessibility under the "
+"Equality Act 2010 in the United Kingdom."
+msgstr ""
+"WCAG 2.1 AA הוא התקן המשמש להערכת נגישות אתרים במסגרת ה-Equality Act 2010 "
+"בבריטניה."
+
+#: includes/class-rpwa-statement.php:45
+msgid ""
+"WCAG 2.1 AA is the standard referenced under the Disability Discrimination "
+"Act 1992 in Australia."
+msgstr ""
+"WCAG 2.1 AA הוא התקן שאליו מפנה ה-Disability Discrimination Act 1992 "
+"באוסטרליה."
+
+#: includes/class-rpwa-statement.php:46
+msgid ""
+"WCAG 2.1 AA is the basis of the Israeli Standard (IS) 5568 for internet "
+"content accessibility."
+msgstr "WCAG 2.1 AA הוא הבסיס לתקן הישראלי ת״י 5568 לנגישות תכנים באינטרנט."
+
+#: includes/class-rpwa-statement.php:54
+msgid "You are not allowed to do that."
+msgstr "אין לך הרשאה לבצע פעולה זו."
+
+#: includes/class-rpwa-statement.php:111 includes/class-rpwa-statement.php:227
+msgid "Accessibility Statement"
+msgstr "הצהרת נגישות"
+
+#. translators: %s: organization or website name.
+#: includes/class-rpwa-statement.php:164
+#, php-format
+msgid ""
+"%s is committed to making its website accessible to as many people as "
+"possible, including people with disabilities, and to providing an equal and "
+"dignified browsing experience for all visitors."
+msgstr ""
+"%s מחויב להנגשת האתר עבור מגוון רחב ככל האפשר של אנשים, ובכלל זה אנשים עם "
+"מוגבלות, ולמתן חוויית גלישה שוויונית ומכובדת לכל המבקרים."
+
+#: includes/class-rpwa-statement.php:168
+msgid "Conformance standard"
+msgstr "תקן התאימות"
+
+#: includes/class-rpwa-statement.php:169
+msgid ""
+"We aim for this website to conform to the Web Content Accessibility "
+"Guidelines (WCAG) 2.1 at Level AA."
+msgstr ""
+"אנו שואפים שאתר זה יעמוד בהנחיות לנגישות תכנים באינטרנט (WCAG) 2.1 ברמה AA."
+
+#: includes/class-rpwa-statement.php:172
+msgid "Accessibility features on this website"
+msgstr "תכונות הנגישות באתר זה"
+
+#: includes/class-rpwa-statement.php:173
+msgid ""
+"The website offers an accessibility toolbar that lets visitors adjust the "
+"presentation to their needs, including:"
+msgstr ""
+"האתר מציע סרגל נגישות המאפשר למבקרים להתאים את התצוגה לצורכיהם, ובכלל זה:"
+
+#: includes/class-rpwa-statement.php:176
+msgid "Enlarging text and zooming the page"
+msgstr "הגדלת טקסט והגדלת תצוגת העמוד"
+
+#: includes/class-rpwa-statement.php:177
+msgid ""
+"High-contrast, dark, light, and monochrome color modes, plus color-blindness "
+"filters"
+msgstr ""
+"מצבי צבע של ניגודיות גבוהה, כהה, בהירה ומונוכרום, וכן מסנני עיוורון צבעים"
+
+#: includes/class-rpwa-statement.php:178
+msgid "Adjustable line, word, and letter spacing and a readable font"
+msgstr "התאמת מרווחי שורות, מילים ואותיות וגופן קריא"
+
+#: includes/class-rpwa-statement.php:179
+msgid ""
+"Enhanced keyboard navigation, a skip-to-content link, and screen-reader "
+"support"
+msgstr "ניווט מקלדת משופר, קישור \"דלג לתוכן\" ותמיכה בקוראי מסך"
+
+#: includes/class-rpwa-statement.php:180
+msgid "Reading aloud of page text and voice commands (in supported browsers)"
+msgstr "הקראת טקסט העמוד ופקודות קוליות (בדפדפנים נתמכים)"
+
+#: includes/class-rpwa-statement.php:181
+msgid ""
+"Stopping animations, highlighting links and headings, a reading mask, and a "
+"screen magnifier"
+msgstr "עצירת אנימציות, הדגשת קישורים וכותרות, מסכת קריאה וזכוכית מגדלת"
+
+#: includes/class-rpwa-statement.php:188
+msgid "Limitations"
+msgstr "מגבלות"
+
+#: includes/class-rpwa-statement.php:189
+msgid ""
+"Despite our efforts, some parts of the website may not yet be fully "
+"accessible. We keep working to improve accessibility on an ongoing basis."
+msgstr ""
+"למרות מאמצינו, ייתכן שחלקים מסוימים באתר עדיין אינם נגישים במלואם. אנו "
+"ממשיכים לפעול לשיפור הנגישות באופן שוטף."
+
+#: includes/class-rpwa-statement.php:191
+msgid "Feedback and contact"
+msgstr "משוב ויצירת קשר"
+
+#: includes/class-rpwa-statement.php:193
+msgid ""
+"If you encounter an accessibility barrier on this website, or need "
+"information in an accessible format, please contact us and we will make "
+"every effort to help:"
+msgstr ""
+"אם נתקלתם במחסום נגישות באתר זה, או שאתם זקוקים למידע בפורמט נגיש, אנא צרו "
+"איתנו קשר ונעשה כל מאמץ לסייע:"
+
+#: includes/class-rpwa-statement.php:196
+msgid "Email:"
+msgstr "אימייל:"
+
+#: includes/class-rpwa-statement.php:199
+msgid "Phone:"
+msgstr "טלפון:"
+
+#: includes/class-rpwa-statement.php:203
+msgid ""
+"If you encounter an accessibility barrier on this website, or need "
+"information in an accessible format, you can reach us through the contact "
+"options published on this website and we will make every effort to help."
+msgstr ""
+"אם נתקלתם במחסום נגישות באתר זה, או שאתם זקוקים למידע בפורמט נגיש, ניתן "
+"לפנות אלינו דרך ערוצי יצירת הקשר המפורסמים באתר ונעשה כל מאמץ לסייע."
+
+#. translators: %s: localized date.
+#: includes/class-rpwa-statement.php:208
+#, php-format
+msgid "This statement was last updated on %s."
+msgstr "הצהרה זו עודכנה לאחרונה בתאריך %s."
+
+#: includes/class-rpwa-widget.php:315
+msgid "Image has no description"
+msgstr "אין תיאור לתמונה"
+
+#: includes/class-rpwa-widget.php:317
+msgid "On"
+msgstr "פעיל"
+
+#: includes/class-rpwa-widget.php:318
+msgid "Off"
+msgstr "כבוי"
+
+#: includes/class-rpwa-widget.php:319
+msgid "Click any text to hear it read aloud"
+msgstr "לחצו על טקסט כדי להקריא"
+
+#: includes/class-rpwa-widget.php:320
+msgid "Pause"
+msgstr "השהה"
+
+#: includes/class-rpwa-widget.php:321
+msgid "Stop"
+msgstr "עצור"
+
+#: includes/class-rpwa-widget.php:322
+msgid "Resume"
+msgstr "המשך"
+
+#: includes/class-rpwa-widget.php:323
+msgid ""
+"This device has no voice for this language, so the text cannot be read aloud."
+msgstr "במכשיר הזה אין קול לשפה הזו, ולכן אי אפשר להקריא את הטקסט."
+
+#: includes/class-rpwa-widget.php:324
+msgid "Text-to-speech is not supported in this browser"
+msgstr "הקראת טקסט אינה נתמכת בדפדפן הזה"
+
+#: includes/class-rpwa-widget.php:325
+msgid "Voice commands are not supported in this browser"
+msgstr "פקודות קוליות אינן נתמכות בדפדפן הזה"
+
+#: includes/class-rpwa-widget.php:326
+msgid "Voice commands are listening"
+msgstr "פקודות קוליות מאזינות"
+
+#: includes/class-rpwa-widget.php:327
+msgid "Voice commands stopped"
+msgstr "פקודות קוליות הופסקו"
+
+#: includes/class-rpwa-widget.php:328
+msgid "Re-enable accessibility"
+msgstr "הפעל מחדש נגישות"
+
+#: includes/class-rpwa-widget.php:329
+msgid "Turn off the accessibility toolbar on this site?"
+msgstr "האם להשבית את תוסף הנגישות באתר זה?"
+
+#: includes/class-rpwa-widget.php:331
+msgid "Close"
+msgstr "סגור"
+
+#: includes/class-rpwa-widget.php:332
+msgid "Switch keyboard language"
+msgstr "החלף שפת מקלדת"
+
+#: includes/class-rpwa-widget.php:333
+msgid "Capital letters"
+msgstr "אותיות גדולות"
+
+#: includes/class-rpwa-widget.php:334
+msgid "Space"
+msgstr "רווח"
+
+#: includes/class-rpwa-widget.php:335
+msgid "Backspace"
+msgstr "מחיקה לאחור"
+
+#: includes/class-rpwa-widget.php:336
+msgid "Enter"
+msgstr "אנטר"
+
+#: includes/class-rpwa-widget.php:353
+msgid "Skip to content"
+msgstr "דלג לתוכן"
+
+#: includes/class-rpwa-widget.php:489
+msgid "Open accessibility menu"
+msgstr "פתח תפריט נגישות"
+
+#: includes/class-rpwa-widget.php:505
+msgid "Accessibility settings"
+msgstr "הגדרות נגישות"
+
+#: includes/class-rpwa-widget.php:507
+msgid "Close accessibility menu"
+msgstr "סגור תפריט נגישות"
+
+#: includes/class-rpwa-widget.php:522
+msgid "Smart navigation"
+msgstr "ניווט חכם"
+
+#: includes/class-rpwa-widget.php:569
+msgid "Decrease text size"
+msgstr "הקטן טקסט"
+
+#: includes/class-rpwa-widget.php:569
+msgid "A-"
+msgstr "א-"
+
+#: includes/class-rpwa-widget.php:571
+msgid "Reset text size"
+msgstr "אפס גודל טקסט"
+
+#: includes/class-rpwa-widget.php:573
+msgid "Increase text size"
+msgstr "הגדל טקסט"
+
+#: includes/class-rpwa-widget.php:573
+msgid "A+"
+msgstr "א+"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:606
+#, php-format
+msgid "Decrease %s"
+msgstr "הקטן %s"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:609
+#, php-format
+msgid "Reset %s"
+msgstr "אפס %s"
+
+#. translators: %s: name of the spacing setting, e.g. "Line spacing".
+#: includes/class-rpwa-widget.php:612
+#, php-format
+msgid "Increase %s"
+msgstr "הגדל %s"
+
+#: includes/class-rpwa-widget.php:629
+msgid "Decrease zoom"
+msgstr "הקטן תצוגה"
+
+#: includes/class-rpwa-widget.php:630
+msgid "Reset zoom"
+msgstr "אפס תצוגה"
+
+#: includes/class-rpwa-widget.php:631
+msgid "Increase zoom"
+msgstr "הגדל תצוגה"
+
+#: includes/class-rpwa-widget.php:660
+msgid "Reset all settings"
+msgstr "איפוס כל ההגדרות"
+
+#: includes/class-rpwa-widget.php:662
+msgid "Turn off accessibility toolbar"
+msgstr "כיבוי תוסף נגישות"
+
+#: includes/class-rpwa-widget.php:664
+msgid "Accessibility statement"
+msgstr "הצהרת נגישות"
+
+#. translators: %s: the Rank+ brand name (do not translate it).
+#: includes/class-rpwa-widget.php:672
+#, php-format
+msgid "Powered by %s — smart organic SEO"
+msgstr "מופעל ע״י %s — קידום אורגני חכם"
+
+#: website-accessibility-by-rankplus.php:196
+msgid "Settings"
+msgstr "הגדרות"

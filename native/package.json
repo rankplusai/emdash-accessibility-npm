@@ -1,0 +1,30 @@
+{
+	"name": "@rankplus/emdash-accessibility",
+	"version": "1.0.0",
+	"description": "Accessibility toolbar and accessibility statement generator for EmDash sites.",
+	"keywords": ["emdash", "emdash-plugin", "accessibility"],
+	"homepage": "https://www.rankplus.io/en/tools/accessibility-plugin/",
+	"repository": { "type": "git", "url": "git+https://github.com/rankplusai/emdash-accessibility-npm.git" },
+	"bugs": { "url": "https://www.rankplus.io/en/contact/" },
+	"author": { "name": "Rank+", "url": "https://www.rankplus.io/" },
+	"type": "module",
+	"license": "GPL-2.0-or-later",
+	"main": "./dist/index.mjs",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.mts",
+			"import": "./dist/index.mjs"
+		}
+	},
+	"files": ["dist", "README.md", "LICENSE"],
+	"publishConfig": { "access": "public" },
+	"scripts": {
+		"build": "tsdown src/index.ts --format esm --dts --clean",
+		"test": "npm run build && vitest run",
+		"typecheck": "tsc --noEmit",
+		"prepublishOnly": "cd .. && npm run gen && npm run build -w native"
+	},
+	"peerDependencies": {
+		"emdash": ">=1.8.0"
+	}
+}

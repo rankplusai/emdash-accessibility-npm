@@ -5,6 +5,7 @@
 // plugin the site runs later. released-snippets/ holds every one that was
 // released; each must work with today's routes and toolbar.
 
+import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -15,6 +16,10 @@ import {
 
 const FOLDER = resolve(import.meta.dirname, "released-snippets");
 const DIRECTORY_ID = "r_rmfdxemgftgxikcq";
+// SHA-256 of every released file's bytes. A line is added on release day, never changed.
+const RELEASED: Record<string, string> = {
+	"1.0.0.txt": "f878a228d6447ca298f170e8c5314893a7fbddc14027de69dc2c94539defe9c7",
+};
 // Anything that is no text file, such as .DS_Store, is no snippet. A text file
 // with another name than a version's fails below: it may be one, or a stray copy.
 const texts = readdirSync(FOLDER).filter((file) => file.endsWith(".txt"));
@@ -33,6 +38,14 @@ it("every text file is named after a version", () => {
 it("the newest is today's: a changed loader needs a new file here, next to the old ones", () => {
 	expect(files).not.toEqual([]);
 	expect(read(files.at(-1)!)).toBe(loaderSnippet(DIRECTORY_ID));
+});
+
+it("a released snippet is never edited", () => {
+	expect([...texts].sort(), "every released file has a SHA-256 in RELEASED, and every entry has its file").toEqual(Object.keys(RELEASED).sort());
+	for (const file of texts) {
+		const sha256 = createHash("sha256").update(readFileSync(resolve(FOLDER, file))).digest("hex");
+		expect(sha256, `${file} was changed. A released snippet is never edited: a changed loader gets a new file.`).toBe(RELEASED[file]);
+	}
 });
 
 describe.each(files)("the snippet of %s", (file) => {

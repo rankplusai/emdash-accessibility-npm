@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
-msgid "Is Rank+ - Website Accessibility working well for you?"
-msgstr "Rank+ - נגישות אתרים עובד לך טוב?"
+msgid "Is Accessibility+ working well for you?"
+msgstr "נגישות+ עובד טוב אצלכם?"
 
 #: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
 msgid ""
@@ -49,7 +49,7 @@ msgstr "דרגו את התוסף"
 #: includes/class-rpwa-review.php:196
 #, php-format
 msgid "Finding this plugin useful? Please %s on WordPress.org."
-msgstr "התוסף עוזר לך? נשמח אם %s ב-WordPress.org."
+msgstr "התוסף עוזר לכם? נשמח אם %s ב-WordPress.org."
 
 #: includes/class-rpwa-review.php:198
 msgid "leave a review"
@@ -261,13 +261,11 @@ msgid ""
 "Contact email: that is not a valid email address, so nothing was generated "
 "and the previously saved address was kept. Correct the address and submit "
 "again."
-msgstr ""
-"דוא\"ל ליצירת קשר: זו אינה כתובת דוא\"ל תקינה, ולכן לא נוצר דבר והכתובת "
-"שנשמרה קודם נשמרה. תקנו את הכתובת ושלחו שוב."
+msgstr "אימייל ליצירת קשר: זו אינה כתובת אימייל תקינה, ולכן לא נוצר דבר והכתובת שנשמרה קודם נשמרה. תקנו את הכתובת ושלחו שוב."
 
 #: includes/class-rpwa-settings.php:272
-msgid "Rank+ - Website Accessibility"
-msgstr "Rank+ - נגישות אתרים"
+msgid "Accessibility+ - Accessibility toolbar by Rank+"
+msgstr "נגישות+ - תוסף נגישות מבית Rank+‎"
 
 #: includes/class-rpwa-settings.php:275
 msgid "Settings saved."
@@ -292,7 +290,7 @@ msgstr "הפעלת הסרגל"
 
 #: includes/class-rpwa-settings.php:307
 msgid "Show the floating accessibility button on the website"
-msgstr "הצג כפתור נגישות צף באתר"
+msgstr "הצגת כפתור נגישות צף באתר"
 
 #: includes/class-rpwa-settings.php:309
 msgid ""
@@ -377,7 +375,7 @@ msgstr "תיוג שדות טופס אוטומטי"
 
 #: includes/class-rpwa-settings.php:390
 msgid "Automatically add an aria-label to unlabeled form fields"
-msgstr "הוסף aria-label אוטומטית לשדות טופס לא מתויגים"
+msgstr "הוספת aria-label אוטומטית לשדות טופס לא מתויגים"
 
 #: includes/class-rpwa-settings.php:392
 msgid ""
@@ -395,7 +393,7 @@ msgstr "קרדיט Rank+"
 
 #: includes/class-rpwa-settings.php:400
 msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
-msgstr "הצג קישור קטן \"מופעל ע״י Rank+\" בתחתית הסרגל"
+msgstr "הצגת קישור קטן \"מופעל ע״י Rank+\" בתחתית הסרגל"
 
 #: includes/class-rpwa-settings.php:402
 msgid ""
@@ -736,7 +734,7 @@ msgstr "הפעל מחדש נגישות"
 
 #: includes/class-rpwa-widget.php:329
 msgid "Turn off the accessibility toolbar on this site?"
-msgstr "האם להשבית את תוסף הנגישות באתר זה?"
+msgstr "האם להשבית את סרגל הנגישות באתר זה?"
 
 #: includes/class-rpwa-widget.php:331
 msgid "Close"
@@ -838,7 +836,7 @@ msgstr "איפוס כל ההגדרות"
 
 #: includes/class-rpwa-widget.php:662
 msgid "Turn off accessibility toolbar"
-msgstr "כיבוי תוסף נגישות"
+msgstr "כיבוי סרגל הנגישות"
 
 #: includes/class-rpwa-widget.php:664
 msgid "Accessibility statement"

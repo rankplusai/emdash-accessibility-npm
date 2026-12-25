@@ -269,7 +269,7 @@ class RPWA_Settings
         $section_labels = $this->section_labels();
         ?>
         <div class="wrap rpwa-wrap">
-            <h1><?php rpwa_e_brand(__('Rank+ - Website Accessibility', 'website-accessibility-by-rankplus')); ?></h1>
+            <h1><?php rpwa_e_brand(__('Accessibility+ - Accessibility toolbar by Rank+', 'website-accessibility-by-rankplus')); ?></h1>
 
             <?php if ($saved): ?>
                 <div class="notice notice-success is-dismissible"><p><?php esc_html_e('Settings saved.', 'website-accessibility-by-rankplus'); ?></p></div>

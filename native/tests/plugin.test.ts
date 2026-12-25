@@ -85,7 +85,7 @@ describe("the public routes", () => {
 	});
 
 	it("say the toolbar is off on a fresh install", async () => {
-		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.1-[0-9a-f]{8}$/), enabled: false });
+		expect(await data("config")).toEqual({ v: expect.stringMatching(/^1\.0\.2-[0-9a-f]{8}$/), enabled: false });
 	});
 
 	it("give the toolbar's texts in the language asked for, once it is on", async () => {
@@ -120,7 +120,7 @@ describe("the public routes", () => {
 		const right = await host.request(`toolbar?v=${v}`);
 		expect(right.status).toBe(200);
 		expect(right.headers.get("cache-control")).toBe(TOOLBAR_CACHE);
-		const other = await host.request("toolbar?v=1.0.1-00000000");
+		const other = await host.request("toolbar?v=1.0.2-00000000");
 		expect(other.ok).toBe(false);
 		expect(other.headers.get("cache-control")).toBe("private, no-store");
 		expect(await other.text()).not.toContain("RPWAEmdash");

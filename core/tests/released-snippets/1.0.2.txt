@@ -1,0 +1,42 @@
+<script is:inline>
+// Accessibility+ - Accessibility toolbar by Rank+
+(async () => {
+	// This tag's own nonce, if it has one, for what step 4 adds. It can be read only now.
+	const nonce = document.currentScript && document.currentScript.nonce;
+	const element = (tag) => {
+		const made = document.createElement(tag);
+		if (nonce && typeof nonce === "string") made.nonce = nonce;
+		return made;
+	};
+	// 1. Once per plugin id.
+	const id = "r_rmfdxemgftgxikcq";
+	const ran = window.__rpwaLoader = Object(window.__rpwaLoader);
+	if (ran[id]) return;
+	ran[id] = 1;
+	// 2. Asks this site only (same-origin: no <base> or redirect leads elsewhere), without cookies.
+	const get = async (route) => {
+		const response = await fetch("/_emdash/api/plugins/r_rmfdxemgftgxikcq/" + route, { credentials: "omit", mode: "same-origin" });
+		return response.ok ? (await response.json()).data : undefined;
+	};
+	// 3. The settings, for the page's language.
+	const answer = await get("config?lang=" + encodeURIComponent(document.documentElement.lang || ""));
+	if (answer.enabled !== true || typeof answer.v !== "string" || !/^[\w.-]{1,40}$/.test(answer.v)) return;
+	// 4. The toolbar's styles and script, unless they are here already.
+	if (!window.RPWAEmdash) {
+		const bar = await get("toolbar?v=" + answer.v);
+		if (bar.v !== answer.v || typeof bar.css !== "string" || typeof bar.js !== "string") return;
+		if (!document.getElementById("rpwa-style")) {
+			const style = element("style");
+			style.id = "rpwa-style";
+			style.textContent = bar.css;
+			document.head.appendChild(style);
+		}
+		const script = element("script");
+		script.text = bar.js;
+		document.head.appendChild(script).remove();
+	}
+	// 5. The toolbar does the rest.
+	await window.RPWAEmdash.start(answer, get);
+	// Any failure ends here, in silence; a malformed answer is a TypeError above.
+})().catch(() => {});
+</script>

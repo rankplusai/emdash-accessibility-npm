@@ -1,5 +1,5 @@
 /*!
- * Rank+ - Website Accessibility — front-end toolbar.
+ * Accessibility+ - Accessibility toolbar by Rank+ — front-end toolbar.
  * Self-contained: no external requests; visitor preferences live only in
  * this browser (localStorage + one opt-out cookie).
  */

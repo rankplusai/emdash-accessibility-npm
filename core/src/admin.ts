@@ -64,8 +64,12 @@ const sections = Object.keys(SECTIONS) as Section[];
 export const context = (text: string): Block => ({ type: "context", text });
 const section = (text: string): Block => ({ type: "section", text });
 
-const FOOTER: Block[] = [
-	context("Rank+ - Website Accessibility"),
+/** The plugin's name, as its listing has it; Hebrew has its own. */
+const NAME = "Accessibility+ - Accessibility toolbar by Rank+";
+const HEBREW_NAME = "נגישות+ - תוסף נגישות מבית Rank+";
+
+const footer = (lang: Lang): Block[] => [
+	context(wholeBrand(lang, lang === "he" ? HEBREW_NAME : NAME)),
 	{
 		type: "actions",
 		elements: [
@@ -255,7 +259,7 @@ async function screen(
 		{ type: "header", text: own("page_title") },
 		{
 			type: "tab",
-			panels: panels.map(({ label, blocks }) => ({ label, blocks: [...blocks, ...FOOTER] })),
+			panels: panels.map(({ label, blocks }) => ({ label, blocks: [...blocks, ...footer(lang)] })),
 			default_tab: tab,
 		},
 	];

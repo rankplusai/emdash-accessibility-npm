@@ -12,12 +12,12 @@ if (!defined('ABSPATH')) {
 }
 
 /**
- * Escapes plain text and wraps every "Rank+" in it. The result is HTML whose
+ * Escapes plain text and wraps every "Rank+" and "Accessibility+" in it. The result is HTML whose
  * only markup is that wrapper.
  */
 function rpwa_brand_html($text)
 {
-    return str_replace('Rank+', '<bdi dir="ltr">Rank+</bdi>', esc_html($text));
+    return str_replace(['Accessibility+', 'Rank+'], ['<bdi dir="ltr">Accessibility+</bdi>', '<bdi dir="ltr">Rank+</bdi>'], esc_html($text));
 }
 
 /** Prints plain text with the brand kept left-to-right. */

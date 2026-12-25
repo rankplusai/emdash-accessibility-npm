@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
-msgid "Is Rank+ - Website Accessibility working well for you?"
-msgstr "Rank+ - Website Accessibility хорошо работает у вас?"
+msgid "Is Accessibility+ working well for you?"
+msgstr "Accessibility+ хорошо работает у вас?"
 
 #: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
 msgid ""
@@ -31,7 +31,7 @@ msgstr "Может быть, позже"
 
 #: includes/class-rpwa-review.php:121 includes/class-rpwa-review.php:143
 msgid "I already did"
-msgstr "Я уже оценил(а)"
+msgstr "Отзыв уже оставлен"
 
 #: includes/class-rpwa-review.php:122 includes/class-rpwa-review.php:144
 msgid "Don't ask again"
@@ -264,14 +264,11 @@ msgid ""
 "Contact email: that is not a valid email address, so nothing was generated "
 "and the previously saved address was kept. Correct the address and submit "
 "again."
-msgstr ""
-"Контактный e-mail: это недопустимый адрес электронной почты, поэтому ничего "
-"не было создано, а ранее сохранённый адрес оставлен. Исправьте адрес и "
-"отправьте снова."
+msgstr "Контактный email: это недопустимый адрес, поэтому ничего не было создано, а ранее сохранённый адрес оставлен. Исправьте адрес и отправьте снова."
 
 #: includes/class-rpwa-settings.php:272
-msgid "Rank+ - Website Accessibility"
-msgstr "Rank+ - Доступность сайта"
+msgid "Accessibility+ - Accessibility toolbar by Rank+"
+msgstr "Accessibility+ - Панель доступности от Rank+"
 
 #: includes/class-rpwa-settings.php:275
 msgid "Settings saved."
@@ -406,7 +403,7 @@ msgstr "Упоминание Rank+"
 
 #: includes/class-rpwa-settings.php:400
 msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
-msgstr "Показывать небольшую ссылку «Powered by Rank+» в нижней части панели"
+msgstr "Показывать небольшую ссылку «Работает на Rank+» в нижней части панели"
 
 #: includes/class-rpwa-settings.php:402
 msgid ""
@@ -762,7 +759,7 @@ msgstr "Голосовые команды не поддерживаются в �
 
 #: includes/class-rpwa-widget.php:326
 msgid "Voice commands are listening"
-msgstr "Голосовые команды слушают"
+msgstr "Голосовые команды: идёт прослушивание"
 
 #: includes/class-rpwa-widget.php:327
 msgid "Voice commands stopped"

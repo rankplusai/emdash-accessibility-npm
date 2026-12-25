@@ -152,8 +152,7 @@ describe("the page", () => {
 			expect(field(page, "credit").label).toBe(rtl ? credit.replace("Rank+", `Rank+${MARK}`) : credit);
 			const named = texts(page).filter((text) => text.includes("Rank+"));
 			expect(named).toHaveLength(5);
-			// Where English text follows on both sides, the plus is right without a mark.
-			for (const text of named) if (rtl && !text.startsWith("Rank+ - Website")) expect(text).toMatch(/Rank\+\u200e/);
+			for (const text of named) if (rtl) expect(text).toMatch(/Rank\+\u200e/);
 			if (!rtl) expect(JSON.stringify(page)).not.toContain(MARK);
 		}
 	});
@@ -194,7 +193,7 @@ describe("the page", () => {
 		for (const variant of ["native", "registry"] as const) {
 			const page = await open(memoryHost(variant).host);
 			for (const { blocks } of panels(page)) {
-				expect(blocks.at(-2)).toEqual({ type: "context", text: "Rank+ - Website Accessibility" });
+				expect(blocks.at(-2)).toEqual({ type: "context", text: "Accessibility+ - Accessibility toolbar by Rank+" });
 				expect(blocks.at(-1)).toMatchObject({
 					type: "actions",
 					elements: [{ type: "link", target: { kind: "external", url: "https://www.rankplus.io/" } }],

@@ -19,6 +19,7 @@ const DIRECTORY_ID = "r_rmfdxemgftgxikcq";
 // SHA-256 of every released file's bytes. A line is added on release day, never changed.
 const RELEASED: Record<string, string> = {
 	"1.0.0.txt": "f878a228d6447ca298f170e8c5314893a7fbddc14027de69dc2c94539defe9c7",
+	"1.0.2.txt": "b0430af6bb05565a002b1bfdd321f3a89d1755aef6e5bc951e3796ef88fa34de",
 };
 // Anything that is no text file, such as .DS_Store, is no snippet. A text file
 // with another name than a version's fails below: it may be one, or a stray copy.

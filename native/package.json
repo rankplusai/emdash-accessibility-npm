@@ -1,6 +1,6 @@
 {
 	"name": "@rankplus/emdash-accessibility",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "Accessibility toolbar and accessibility statement generator for EmDash sites.",
 	"keywords": ["emdash", "emdash-plugin", "accessibility"],
 	"homepage": "https://www.rankplus.io/en/tools/accessibility-plugin/",

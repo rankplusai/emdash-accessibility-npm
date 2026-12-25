@@ -1,4 +1,4 @@
-# Rank+ - Website Accessibility for EmDash
+# Accessibility+ - Accessibility toolbar by Rank+ for EmDash
 
 An accessibility toolbar for your EmDash site, with a generator for your accessibility statement. Visitors open the toolbar from a button on the page and adjust the site to the way they read, see and navigate.
 

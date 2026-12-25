@@ -5,16 +5,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
-msgid "Is Rank+ - Website Accessibility working well for you?"
-msgstr "Funktioniert Rank+ - Website Accessibility gut für dich?"
+msgid "Is Accessibility+ working well for you?"
+msgstr "Funktioniert Accessibility+ gut für dich?"
 
 #: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
 msgid ""
 "A short review on WordPress.org helps other site owners find it. It takes "
 "about a minute."
-msgstr ""
-"Eine kurze Bewertung auf WordPress.org hilft anderen Website-Betreibern, das "
-"Plugin zu finden. Das dauert etwa eine Minute."
+msgstr "Eine kurze Rezension auf WordPress.org hilft anderen Website-Betreibern, das Plugin zu finden. Das dauert etwa eine Minute."
 
 #: includes/class-rpwa-review.php:119 includes/class-rpwa-review.php:142
 msgid "Rate on WordPress.org"
@@ -53,7 +51,7 @@ msgstr "Gefällt dir das Plugin? Bitte %s auf WordPress.org."
 
 #: includes/class-rpwa-review.php:198
 msgid "leave a review"
-msgstr "hinterlasse eine Bewertung"
+msgstr "hinterlasse eine Rezension"
 
 #: includes/class-rpwa-settings.php:24 includes/class-rpwa-settings.php:25
 #: includes/class-rpwa-widget.php:491
@@ -191,7 +189,7 @@ msgstr "Navigation"
 
 #: includes/class-rpwa-settings.php:87 includes/class-rpwa-widget.php:533
 msgid "Contrast & color"
-msgstr "Kontrast & Farbe"
+msgstr "Kontrast und Farbe"
 
 #: includes/class-rpwa-settings.php:88 includes/class-rpwa-widget.php:562
 msgid "Content"
@@ -234,11 +232,7 @@ msgid ""
 "Main color: that color is too light for white text and too dark for black "
 "text, so the toolbar text could not stay readable on it. Choose a darker or "
 "a lighter color. The previous color was kept."
-msgstr ""
-"Hauptfarbe: Diese Farbe ist zu hell für weißen Text und zu dunkel für "
-"schwarzen Text, daher könnte der Text der Leiste darauf nicht lesbar "
-"bleiben. Wählen Sie eine dunklere oder eine hellere Farbe. Die vorherige "
-"Farbe wurde beibehalten."
+msgstr "Hauptfarbe: Diese Farbe ist zu hell für weißen Text und zu dunkel für schwarzen Text, daher könnte der Text der Werkzeugleiste darauf nicht lesbar bleiben. Wähle eine dunklere oder eine hellere Farbe. Die vorherige Farbe wurde beibehalten."
 
 #: includes/class-rpwa-settings.php:193
 msgid "Statement details saved."
@@ -248,10 +242,7 @@ msgstr "Angaben zur Erklärung gespeichert."
 msgid ""
 "A draft accessibility statement page was created. Review it, adjust the "
 "wording to match your website, and publish it."
-msgstr ""
-"Ein Seitenentwurf für die Barrierefreiheitserklärung wurde erstellt. Den "
-"Entwurf prüfen, den Wortlaut an die Website anpassen und anschließend "
-"veröffentlichen."
+msgstr "Ein Seitenentwurf für die Barrierefreiheitserklärung wurde erstellt. Prüfe den Entwurf, passe den Wortlaut an deine Website an und veröffentliche ihn."
 
 #: includes/class-rpwa-settings.php:200
 msgid "Edit the draft page"
@@ -259,23 +250,18 @@ msgstr "Entwurfsseite bearbeiten"
 
 #: includes/class-rpwa-settings.php:204
 msgid "The statement page could not be created. Please try again."
-msgstr ""
-"Die Seite mit der Erklärung konnte nicht erstellt werden. Bitte erneut "
-"versuchen."
+msgstr "Die Seite mit der Erklärung konnte nicht erstellt werden. Bitte versuche es erneut."
 
 #: includes/class-rpwa-settings.php:207
 msgid ""
 "Contact email: that is not a valid email address, so nothing was generated "
 "and the previously saved address was kept. Correct the address and submit "
 "again."
-msgstr ""
-"Kontakt-E-Mail: Das ist keine gültige E-Mail-Adresse, daher wurde nichts "
-"erzeugt und die zuvor gespeicherte Adresse beibehalten. Korrigieren Sie die "
-"Adresse und senden Sie erneut."
+msgstr "Kontakt-E-Mail: Das ist keine gültige E-Mail-Adresse, daher wurde nichts erzeugt und die zuvor gespeicherte Adresse beibehalten. Korrigiere die Adresse und sende das Formular erneut."
 
 #: includes/class-rpwa-settings.php:272
-msgid "Rank+ - Website Accessibility"
-msgstr "Rank+ - Website Accessibility"
+msgid "Accessibility+ - Accessibility toolbar by Rank+"
+msgstr "Accessibility+ - Accessibility toolbar by Rank+"
 
 #: includes/class-rpwa-settings.php:275
 msgid "Settings saved."
@@ -286,18 +272,15 @@ msgid ""
 "Another Rank+ accessibility toolbar is already active on this site. Two "
 "floating toolbars will confuse visitors — please keep only one of them "
 "enabled."
-msgstr ""
-"Auf dieser Website ist bereits eine andere Barrierefreiheits-Toolbar von "
-"Rank+ aktiv. Zwei schwebende Toolbars verwirren Besucher – bitte nur eine "
-"von beiden aktiviert lassen."
+msgstr "Auf dieser Website ist bereits eine andere Werkzeugleiste für Barrierefreiheit von Rank+ aktiv. Zwei schwebende Werkzeugleisten verwirren Besucher – bitte lasse nur eine von beiden aktiviert."
 
 #: includes/class-rpwa-settings.php:300
 msgid "Accessibility toolbar"
-msgstr "Barrierefreiheits-Toolbar"
+msgstr "Werkzeugleiste für Barrierefreiheit"
 
 #: includes/class-rpwa-settings.php:303
 msgid "Enable toolbar"
-msgstr "Toolbar aktivieren"
+msgstr "Werkzeugleiste aktivieren"
 
 #: includes/class-rpwa-settings.php:307
 msgid "Show the floating accessibility button on the website"
@@ -307,9 +290,7 @@ msgstr "Den schwebenden Barrierefreiheits-Button auf der Website anzeigen"
 msgid ""
 "Visitors can open the toolbar on any page and adapt the website to their "
 "needs."
-msgstr ""
-"Besucher können die Toolbar auf jeder Seite öffnen und die Website an ihre "
-"Bedürfnisse anpassen."
+msgstr "Besucher können die Werkzeugleiste auf jeder Seite öffnen und die Website an ihre Bedürfnisse anpassen."
 
 #: includes/class-rpwa-settings.php:313
 msgid "Main color"
@@ -321,11 +302,7 @@ msgid ""
 "black to stay legible on the color you pick. A mid-toned color that is "
 "readable with neither is not accepted — choose a clearly darker or clearly "
 "lighter one."
-msgstr ""
-"Die Leiste stellt die Text- und Schaltflächenfarbe automatisch auf Weiß oder "
-"Schwarz um, damit sie auf der gewählten Farbe lesbar bleibt. Eine mittlere "
-"Farbe, die mit keiner von beiden lesbar ist, wird nicht akzeptiert — wählen "
-"Sie eine deutlich dunklere oder hellere."
+msgstr "Die Werkzeugleiste stellt den Text der Kopfzeile und der Buttons automatisch auf Weiß oder Schwarz um, damit er auf der gewählten Farbe lesbar bleibt. Eine mittlere Farbe, auf der beides nicht lesbar ist, wird nicht akzeptiert – wähle eine deutlich dunklere oder hellere."
 
 #: includes/class-rpwa-settings.php:321
 msgid "Button position"
@@ -344,10 +321,7 @@ msgid ""
 "Pick the side that does not cover a chat or cart button. A menu link, a "
 "Gutenberg button or a page-builder button that links to #rpwa-accessibility "
 "opens the toolbar too."
-msgstr ""
-"Wähle die Seite, auf der die Schaltfläche keinen Chat- oder Warenkorb-Button "
-"verdeckt. Auch ein Menülink, ein Gutenberg-Button oder ein Page-Builder-"
-"Button mit dem Link #rpwa-accessibility öffnet die Leiste."
+msgstr "Wähle die Seite, auf der der Button keinen Chat- oder Warenkorb-Button verdeckt. Auch ein Menülink, ein Gutenberg-Button oder ein Page-Builder-Button mit dem Link #rpwa-accessibility öffnet die Werkzeugleiste."
 
 #: includes/class-rpwa-settings.php:331
 msgid "Accessibility statement page"
@@ -362,30 +336,25 @@ msgid ""
 "The page opened by the \"Accessibility statement\" link in the toolbar. You "
 "can generate one below. The link is shown to visitors only after the page is "
 "published."
-msgstr ""
-"Die Seite, die über den Link „Barrierefreiheitserklärung“ in der Toolbar "
-"geöffnet wird. Weiter unten lässt sich eine Erklärung erstellen. Der Link "
-"wird Besuchern erst angezeigt, nachdem die Seite veröffentlicht wurde."
+msgstr "Die Seite, die über den Link „Barrierefreiheitserklärung“ in der Werkzeugleiste geöffnet wird. Weiter unten kannst du eine Erklärung erstellen. Der Link wird Besuchern erst angezeigt, nachdem die Seite veröffentlicht wurde."
 
 #: includes/class-rpwa-settings.php:356
 msgid "Toolbar features"
-msgstr "Toolbar-Funktionen"
+msgstr "Funktionen der Werkzeugleiste"
 
 #: includes/class-rpwa-settings.php:357
 msgid ""
 "You can hide individual features from the toolbar. By default all features "
 "are available."
-msgstr ""
-"Einzelne Funktionen lassen sich aus der Toolbar ausblenden. Standardmäßig "
-"sind alle Funktionen verfügbar."
+msgstr "Du kannst einzelne Funktionen aus der Werkzeugleiste ausblenden. Standardmäßig sind alle Funktionen verfügbar."
 
 #: includes/class-rpwa-settings.php:373
 msgid "Language & behavior"
-msgstr "Sprache & Verhalten"
+msgstr "Sprache und Verhalten"
 
 #: includes/class-rpwa-settings.php:376
 msgid "Reading & voice-command language"
-msgstr "Sprache für Vorlesen & Sprachbefehle"
+msgstr "Sprache für Vorlesen und Sprachbefehle"
 
 #: includes/class-rpwa-settings.php:386
 msgid "Automatic form-field labels"
@@ -412,17 +381,13 @@ msgstr "Rank+-Hinweis"
 
 #: includes/class-rpwa-settings.php:400
 msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
-msgstr ""
-"Einen kleinen „Bereitgestellt von Rank+“-Link in der Fußzeile der Toolbar "
-"anzeigen"
+msgstr "Einen kleinen „Bereitgestellt von Rank+“-Link unten in der Werkzeugleiste anzeigen"
 
 #: includes/class-rpwa-settings.php:402
 msgid ""
 "This is a per-site choice — keep it on if you would like to support the "
 "plugin."
-msgstr ""
-"Diese Einstellung gilt pro Website – wer das Plugin unterstützen möchte, "
-"lässt sie aktiviert."
+msgstr "Diese Einstellung gilt pro Website – lasse sie aktiviert, wenn du das Plugin unterstützen möchtest."
 
 #: includes/class-rpwa-settings.php:409
 msgid "Save settings"
@@ -437,11 +402,7 @@ msgid ""
 "Many accessibility regulations expect websites to publish an accessibility "
 "statement. Fill in your details, then create a draft page on this site or "
 "download the statement as an HTML file."
-msgstr ""
-"Viele Barrierefreiheitsvorschriften erwarten, dass Websites eine "
-"Barrierefreiheitserklärung veröffentlichen. Die Angaben ausfüllen und "
-"anschließend eine Entwurfsseite auf dieser Website erstellen oder die "
-"Erklärung als HTML-Datei herunterladen."
+msgstr "Viele Barrierefreiheitsvorschriften erwarten, dass Websites eine Barrierefreiheitserklärung veröffentlichen. Trage deine Angaben ein und erstelle dann eine Entwurfsseite auf dieser Website oder lade die Erklärung als HTML-Datei herunter."
 
 #: includes/class-rpwa-settings.php:421
 msgid "Organization / website name"
@@ -463,9 +424,7 @@ msgstr "Anwendbarer Standard"
 msgid ""
 "Pick the regulation that applies to your region; the statement will "
 "reference the matching standard."
-msgstr ""
-"Die für die eigene Region geltende Regelung auswählen; die Erklärung "
-"verweist dann auf den passenden Standard."
+msgstr "Wähle die Regelung, die für deine Region gilt; die Erklärung verweist dann auf den passenden Standard."
 
 #: includes/class-rpwa-settings.php:446
 msgid "Save details"
@@ -483,9 +442,7 @@ msgstr "Erklärung herunterladen (HTML)"
 msgid ""
 "The generated text is a starting point, not legal advice — review it and "
 "adapt it to your website before publishing."
-msgstr ""
-"Der generierte Text ist ein Ausgangspunkt, keine Rechtsberatung – vor der "
-"Veröffentlichung prüfen und an die eigene Website anpassen."
+msgstr "Der generierte Text ist ein Ausgangspunkt, keine Rechtsberatung – prüfe ihn und passe ihn vor der Veröffentlichung an deine Website an."
 
 #: includes/class-rpwa-settings.php:455
 msgid "From the makers of Rank+"
@@ -496,10 +453,7 @@ msgid ""
 "This free plugin is built by the team behind Rank+ — the smart organic SEO "
 "platform. Rank+ runs your SEO for you: site audits, content, and ongoing "
 "optimization, all from one dashboard."
-msgstr ""
-"Dieses kostenlose Plugin stammt vom Team hinter Rank+ – der smarten "
-"Plattform für organisches SEO. Rank+ übernimmt die SEO-Arbeit: Website-"
-"Audits, Inhalte und laufende Optimierung, alles über ein Dashboard."
+msgstr "Dieses kostenlose Plugin stammt vom Team hinter Rank+ – der smarten Plattform für organisches SEO. Rank+ übernimmt deine SEO-Arbeit: Website-Audits, Inhalte und laufende Optimierung, alles über ein Dashboard."
 
 #: includes/class-rpwa-settings.php:459
 msgid "Discover Rank+"
@@ -596,7 +550,7 @@ msgstr ""
 
 #: includes/class-rpwa-statement.php:54
 msgid "You are not allowed to do that."
-msgstr "Keine Berechtigung für diese Aktion."
+msgstr "Du darfst diese Aktion nicht ausführen."
 
 #: includes/class-rpwa-statement.php:111 includes/class-rpwa-statement.php:227
 msgid "Accessibility Statement"
@@ -609,11 +563,7 @@ msgid ""
 "%s is committed to making its website accessible to as many people as "
 "possible, including people with disabilities, and to providing an equal and "
 "dignified browsing experience for all visitors."
-msgstr ""
-"%s setzt sich dafür ein, die eigene Website für möglichst viele Menschen "
-"zugänglich zu machen – auch für Menschen mit Behinderungen – und allen "
-"Besucherinnen und Besuchern ein gleichberechtigtes und würdevolles "
-"Nutzungserlebnis zu bieten."
+msgstr "%s setzt sich dafür ein, die eigene Website für möglichst viele Menschen zugänglich zu machen – auch für Menschen mit Behinderungen – und allen Besuchern ein gleichberechtigtes und würdevolles Nutzungserlebnis zu bieten."
 
 #: includes/class-rpwa-statement.php:168
 msgid "Conformance standard"
@@ -635,9 +585,7 @@ msgstr "Barrierefreiheitsfunktionen auf dieser Website"
 msgid ""
 "The website offers an accessibility toolbar that lets visitors adjust the "
 "presentation to their needs, including:"
-msgstr ""
-"Die Website bietet eine Barrierefreiheits-Toolbar, mit der Besucherinnen und "
-"Besucher die Darstellung an ihre Bedürfnisse anpassen können, darunter:"
+msgstr "Die Website bietet eine Werkzeugleiste für Barrierefreiheit, mit der Besucher die Darstellung an ihre Bedürfnisse anpassen können, darunter:"
 
 #: includes/class-rpwa-statement.php:176
 msgid "Enlarging text and zooming the page"
@@ -698,10 +646,7 @@ msgid ""
 "If you encounter an accessibility barrier on this website, or need "
 "information in an accessible format, please contact us and we will make "
 "every effort to help:"
-msgstr ""
-"Sollten Sie auf dieser Website auf eine Barriere stoßen oder Informationen "
-"in einem barrierefreien Format benötigen, kontaktieren Sie uns bitte – wir "
-"werden uns nach Kräften bemühen zu helfen:"
+msgstr "Wenn du auf dieser Website auf eine Barriere stößt oder Informationen in einem barrierefreien Format benötigst, kontaktiere uns bitte – wir werden uns nach Kräften bemühen zu helfen:"
 
 #: includes/class-rpwa-statement.php:196
 msgid "Email:"
@@ -716,11 +661,7 @@ msgid ""
 "If you encounter an accessibility barrier on this website, or need "
 "information in an accessible format, you can reach us through the contact "
 "options published on this website and we will make every effort to help."
-msgstr ""
-"Wenn Sie auf dieser Website auf eine Barriere stoßen oder Informationen in "
-"einem barrierefreien Format benötigen, erreichen Sie uns über die auf dieser "
-"Website veröffentlichten Kontaktmöglichkeiten – wir werden uns nach Kräften "
-"bemühen zu helfen."
+msgstr "Wenn du auf dieser Website auf eine Barriere stößt oder Informationen in einem barrierefreien Format benötigst, erreichst du uns über die auf dieser Website veröffentlichten Kontaktmöglichkeiten – wir werden uns nach Kräften bemühen zu helfen."
 
 #. translators: %s: localized date.
 #: includes/class-rpwa-statement.php:208
@@ -785,7 +726,7 @@ msgstr "Barrierefreiheit wieder aktivieren"
 
 #: includes/class-rpwa-widget.php:329
 msgid "Turn off the accessibility toolbar on this site?"
-msgstr "Barrierefreiheits-Toolbar auf dieser Website deaktivieren?"
+msgstr "Werkzeugleiste für Barrierefreiheit auf dieser Website deaktivieren?"
 
 #: includes/class-rpwa-widget.php:331
 msgid "Close"
@@ -887,7 +828,7 @@ msgstr "Alle Einstellungen zurücksetzen"
 
 #: includes/class-rpwa-widget.php:662
 msgid "Turn off accessibility toolbar"
-msgstr "Barrierefreiheits-Toolbar deaktivieren"
+msgstr "Werkzeugleiste für Barrierefreiheit deaktivieren"
 
 #: includes/class-rpwa-widget.php:664
 msgid "Accessibility statement"

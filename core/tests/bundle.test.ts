@@ -44,9 +44,9 @@ describe("toolbar bundle", () => {
 	});
 
 	it("has a version that changes with either string", () => {
-		expect(BUNDLE_VERSION).toMatch(/^1\.0\.1-[0-9a-f]{8}$/);
+		expect(BUNDLE_VERSION).toMatch(/^1\.0\.2-[0-9a-f]{8}$/);
 		const hash = createHash("sha256").update(`${TOOLBAR_JS}\n${TOOLBAR_CSS}`).digest("hex");
-		expect(BUNDLE_VERSION).toBe(`1.0.1-${hash.slice(0, 8)}`);
+		expect(BUNDLE_VERSION).toBe(`1.0.2-${hash.slice(0, 8)}`);
 	});
 
 	it("is the same every time it is generated", () => {

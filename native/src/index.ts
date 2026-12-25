@@ -38,7 +38,7 @@ export function accessibility(): PluginDescriptor {
 export function createPlugin() {
 	return definePlugin({
 		id: PLUGIN_ID,
-		displayName: "Rank+ - Website Accessibility",
+		displayName: "Accessibility+ - Accessibility toolbar by Rank+",
 		description: "An accessibility toolbar for the site's visitors, and an accessibility statement generator.",
 		version: PLUGIN_VERSION,
 		// For page:fragments, the only thing this plugin asks for.

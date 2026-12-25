@@ -1,4 +1,4 @@
-# Rank+ - Website Accessibility for EmDash: the npm package
+# Accessibility+ - Accessibility toolbar by Rank+ for EmDash: the npm package
 
 An accessibility toolbar for EmDash sites, with a generator for an accessibility statement. Visitors open the toolbar from a button on the page and adjust the site to the way they read, see and navigate.
 

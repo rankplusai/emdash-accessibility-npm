@@ -387,7 +387,7 @@ describe("the text", () => {
 		const snippet = loaderSnippet(ID);
 		expect(snippet).toContain(`"/_emdash/api/plugins/${ID}/"`);
 		expect(snippet).not.toContain("http");
-		expect(snippet).toBe(`<script is:inline>\n// Rank+ - Website Accessibility\n${loaderScript(ID)}\n</script>`);
+		expect(snippet).toBe(`<script is:inline>\n// Accessibility+ - Accessibility toolbar by Rank+\n${loaderScript(ID)}\n</script>`);
 		expect(snippet.match(/<\/script/gi)).toHaveLength(1);
 	});
 

@@ -1,5 +1,5 @@
 /**
- * Rank+ - Website Accessibility — form-label autofix.
+ * Accessibility+ - Accessibility toolbar by Rank+ — form-label autofix.
  *
  * Adds an aria-label to every input/select/textarea on the page that has
  * neither a <label for=id>, a wrapping <label>, an aria-label, nor an

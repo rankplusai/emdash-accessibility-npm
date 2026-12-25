@@ -5,8 +5,8 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 
 #: includes/class-rpwa-review.php:116 includes/class-rpwa-review.php:138
-msgid "Is Rank+ - Website Accessibility working well for you?"
-msgstr "هل تعمل إضافة Rank+ - Website Accessibility جيدًا لديك؟"
+msgid "Is Accessibility+ working well for you?"
+msgstr "هل تعمل إضافة Accessibility+ جيدًا لديك؟"
 
 #: includes/class-rpwa-review.php:117 includes/class-rpwa-review.php:139
 msgid ""
@@ -225,19 +225,14 @@ msgstr "الألمانية"
 msgid ""
 "Main color: that is not a valid color value, so it was not saved and the "
 "previous color was kept."
-msgstr ""
-"اللون الأساسي: هذه ليست قيمة لون صالحة، لذلك لم يتم حفظها وتم الاحتفاظ "
-"باللون السابق."
+msgstr "اللون الرئيسي: هذه ليست قيمة لون صالحة، لذلك لم يتم حفظها وتم الاحتفاظ باللون السابق."
 
 #: includes/class-rpwa-settings.php:137
 msgid ""
 "Main color: that color is too light for white text and too dark for black "
 "text, so the toolbar text could not stay readable on it. Choose a darker or "
 "a lighter color. The previous color was kept."
-msgstr ""
-"اللون الأساسي: هذا اللون فاتح جدًا على النص الأبيض وداكن جدًا على النص الأسود، "
-"لذلك لا يمكن أن يبقى نص شريط الأدوات مقروءًا عليه. اختر لونًا أغمق أو أفتح. تم "
-"الاحتفاظ باللون السابق."
+msgstr "اللون الرئيسي: هذا اللون فاتح جدًا على النص الأبيض وداكن جدًا على النص الأسود، لذلك لا يمكن أن يبقى نص شريط الأدوات مقروءًا عليه. اختر لونًا أغمق أو أفتح. تم الاحتفاظ باللون السابق."
 
 #: includes/class-rpwa-settings.php:193
 msgid "Statement details saved."
@@ -269,8 +264,8 @@ msgstr ""
 "إنشاء أي شيء وتم الاحتفاظ بالعنوان المحفوظ سابقًا. صحّح العنوان وأرسل مرة أخرى."
 
 #: includes/class-rpwa-settings.php:272
-msgid "Rank+ - Website Accessibility"
-msgstr "Rank+ - إمكانية الوصول للمواقع"
+msgid "Accessibility+ - Accessibility toolbar by Rank+"
+msgstr "Accessibility+ - شريط أدوات إمكانية الوصول من Rank+"
 
 #: includes/class-rpwa-settings.php:275
 msgid "Settings saved."
@@ -355,9 +350,7 @@ msgid ""
 "The page opened by the \"Accessibility statement\" link in the toolbar. You "
 "can generate one below. The link is shown to visitors only after the page is "
 "published."
-msgstr ""
-"الصفحة التي يفتحها رابط «بيان إمكانية الوصول» في شريط الأدوات. يمكنك إنشاء "
-"واحدة أدناه. لا يظهر الرابط للزوار إلا بعد نشر الصفحة."
+msgstr "الصفحة التي يفتحها رابط “بيان إمكانية الوصول” في شريط الأدوات. يمكنك إنشاء واحدة أدناه. لا يظهر الرابط للزوار إلا بعد نشر الصفحة."
 
 #: includes/class-rpwa-settings.php:356
 msgid "Toolbar features"
@@ -402,7 +395,7 @@ msgstr "الإشادة بـ Rank+"
 
 #: includes/class-rpwa-settings.php:400
 msgid "Show a small \"Powered by Rank+\" link in the toolbar footer"
-msgstr "عرض رابط صغير «مشغَّل بواسطة Rank+» في أسفل شريط الأدوات"
+msgstr "عرض رابط صغير “مدعوم من Rank+” في أسفل شريط الأدوات"
 
 #: includes/class-rpwa-settings.php:402
 msgid ""
@@ -499,7 +492,7 @@ msgstr "الولايات المتحدة (ADA / Section 508)"
 
 #: includes/class-rpwa-statement.php:29
 msgid "European Union (EN 301 549 / Web Accessibility Directive)"
-msgstr "الاتحاد الأوروبي (EN 301 549 / التوجيه الأوروبي لإتاحة الويب)"
+msgstr "الاتحاد الأوروبي (EN 301 549 / التوجيه الأوروبي لإمكانية الوصول إلى الويب)"
 
 #: includes/class-rpwa-statement.php:30
 msgid "Germany (BITV 2.0 / BFSG)"
@@ -530,18 +523,13 @@ msgid ""
 "WCAG 2.1 AA is the standard commonly used to assess website accessibility "
 "under the Americans with Disabilities Act (ADA) and Section 508 of the "
 "Rehabilitation Act in the United States."
-msgstr ""
-"يُعد WCAG 2.1 AA المعيار الشائع لتقييم إتاحة مواقع الويب بموجب قانون "
-"الأمريكيين ذوي الإعاقة (ADA) والمادة Section 508 من قانون إعادة التأهيل في "
-"الولايات المتحدة."
+msgstr "يُعد WCAG 2.1 AA المعيار الشائع لتقييم إمكانية الوصول إلى المواقع الإلكترونية بموجب قانون الأمريكيين ذوي الإعاقة (ADA) والمادة Section 508 من قانون إعادة التأهيل في الولايات المتحدة."
 
 #: includes/class-rpwa-statement.php:42
 msgid ""
 "WCAG 2.1 AA is the basis of EN 301 549, the standard referenced by the "
 "European Web Accessibility Directive and the European Accessibility Act."
-msgstr ""
-"‏WCAG 2.1 AA هو أساس المعيار EN 301 549، وهو المعيار الذي يشير إليه التوجيه "
-"الأوروبي لإتاحة الويب والقانون الأوروبي لإمكانية الوصول."
+msgstr "‏WCAG 2.1 AA هو أساس المعيار EN 301 549، وهو المعيار الذي يشير إليه التوجيه الأوروبي لإمكانية الوصول إلى الويب والقانون الأوروبي لإمكانية الوصول."
 
 #: includes/class-rpwa-statement.php:43
 msgid ""
@@ -689,10 +677,7 @@ msgid ""
 "If you encounter an accessibility barrier on this website, or need "
 "information in an accessible format, you can reach us through the contact "
 "options published on this website and we will make every effort to help."
-msgstr ""
-"إذا واجهتم عائقًا في الوصول إلى هذا الموقع، أو كنتم بحاجة إلى معلومات بتنسيق "
-"مُيسَّر، يمكنكم التواصل معنا عبر وسائل الاتصال المنشورة في هذا الموقع وسنبذل "
-"قصارى جهدنا للمساعدة."
+msgstr "إذا واجهت عائقًا في إمكانية الوصول على هذا الموقع، أو احتجت إلى معلومات بصيغة متاحة، فيمكنك التواصل معنا عبر وسائل الاتصال المنشورة في هذا الموقع وسنبذل قصارى جهدنا للمساعدة."
 
 #. translators: %s: localized date.
 #: includes/class-rpwa-statement.php:208

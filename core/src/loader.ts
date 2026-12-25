@@ -63,5 +63,5 @@ export function loaderScript(pluginId: string): string {
 
 /** The line an Astro layout takes. */
 export function loaderSnippet(pluginId: string): string {
-	return `<script is:inline>\n// Rank+ - Website Accessibility\n${loaderScript(pluginId)}\n</script>`;
+	return `<script is:inline>\n// Accessibility+ - Accessibility toolbar by Rank+\n${loaderScript(pluginId)}\n</script>`;
 }

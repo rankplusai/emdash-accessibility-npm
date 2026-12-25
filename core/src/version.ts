@@ -1,2 +1,2 @@
 export const PLUGIN_ID = "rankplus-accessibility";
-export const PLUGIN_VERSION = "1.0.0";
+export const PLUGIN_VERSION = "1.0.1";

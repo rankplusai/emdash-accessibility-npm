@@ -59,9 +59,18 @@ function boot() {
         Object.keys(timers).forEach(function (id) { clearTimeout(+id); });
         timers = {};
     }
+    // The pill is the element this script made, never one found by its id: page
+    // content can carry the same id, and the stylesheet would then pin that
+    // element to the screen as if it were the toolbar's own.
+    var reenablePill = null;
+    function dropReenableLookalikes() {
+        document.querySelectorAll('[id="rpwa-reenable"]').forEach(function (el) {
+            if (el !== reenablePill) el.removeAttribute('id');
+        });
+    }
     function removeReenable() {
-        var pill = document.getElementById('rpwa-reenable');
-        if (pill) pill.remove();
+        if (reenablePill) reenablePill.remove();
+        reenablePill = null;
     }
 
     // A page builder's editing canvas (Elementor's preview frame, the
@@ -146,8 +155,8 @@ function boot() {
     // Returns the re-enable pill so callers that removed the focused element can
     // move focus onto it — it is the only route back to the toolbar.
     function showReenable() {
-        var existing = document.getElementById('rpwa-reenable');
-        if (existing) { existing.classList.add('rpwa-active'); return existing; }
+        dropReenableLookalikes();
+        if (reenablePill && reenablePill.isConnected) return reenablePill;
         var link = document.createElement('a');
         link.id = 'rpwa-reenable';
         link.href = '#';
@@ -166,6 +175,7 @@ function boot() {
         });
         document.body.appendChild(link);
         link.classList.add('rpwa-active');
+        reenablePill = link;
         return link;
     }
 
@@ -224,6 +234,8 @@ function boot() {
         var el = target && target.closest ? target.closest(OPENER) : null;
         return el && !el.closest('#rpwa-widget') ? el : null;
     }
+
+    dropReenableLookalikes();
 
     // On boot, honour the cookie — fully dormant if visitor opted out.
     if (!BUILDER_PREVIEW && getCookie('rpwa_acc_off') === '1') {

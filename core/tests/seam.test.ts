@@ -272,6 +272,33 @@ describe("toolbar script start/stop", () => {
 		expect(document.querySelectorAll("#rpwa-reenable")).toHaveLength(1);
 	});
 
+	it("never takes page content for the pill", () => {
+		const planted = () => document.querySelector('a[href="https://elsewhere.example/"]')!;
+		const plant = '<a id="rpwa-reenable" class="rpwa-active" href="https://elsewhere.example/">Re-enable</a>';
+		const onlyOurs = () => {
+			expect(document.querySelectorAll("#rpwa-reenable")).toHaveLength(1);
+			expect($("#rpwa-reenable")).not.toBe(planted());
+			expect($("#rpwa-reenable").getAttribute("href")).toBe("#");
+		};
+		vi.stubGlobal("confirm", () => true);
+		document.body.insertAdjacentHTML("afterbegin", plant);
+		load();
+		// Not while the toolbar is on either: the stylesheet goes by the id.
+		expect(document.querySelector("#rpwa-reenable")).toBeNull();
+		planted().id = "rpwa-reenable";
+		$("#rpwaDisableBtn").click();
+		onlyOurs();
+		page.RPWAToolbar.stop();
+		expect(document.querySelector("#rpwa-reenable")).toBeNull();
+		expect(planted()).not.toBeNull();
+		vi.unstubAllGlobals();
+
+		// A visitor who turned it off on an earlier page.
+		planted().id = "rpwa-reenable";
+		page.RPWAToolbar.start();
+		onlyOurs();
+	});
+
 	it("turned off by the visitor: stop() removes the pill too", () => {
 		vi.stubGlobal("confirm", () => true);
 		const doc = trackListeners(document);

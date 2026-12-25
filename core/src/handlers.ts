@@ -58,12 +58,24 @@ function asked(url: string, name: string): string | null {
 	}
 }
 
+/**
+ * The directory build's host shows visitors the message of a failed route, so
+ * the storage's own words stay out of it. The cause is for the server's log.
+ */
+async function storedSettings(host: Host): Promise<Settings> {
+	try {
+		return await loadSettings(host.settings);
+	} catch (cause) {
+		throw new Error("Rank+ accessibility: the settings could not be read", { cause });
+	}
+}
+
 export async function configRoute(
 	host: Host,
 	url: string,
 ): Promise<{ v: string; enabled: false } | { v: string; enabled: true; cfg: ToolbarConfig }> {
 	await noteLoader(host.kv);
-	const settings = await loadSettings(host.settings);
+	const settings = await storedSettings(host);
 	if (!settings.enabled) return { v: BUNDLE_VERSION, enabled: false };
 	return { v: BUNDLE_VERSION, enabled: true, cfg: buildConfig(settings, pickLang(asked(url, "lang"))) };
 }

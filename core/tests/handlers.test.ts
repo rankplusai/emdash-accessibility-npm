@@ -113,6 +113,15 @@ describe("configRoute", () => {
 		host.kv[method] = () => Promise.reject(new Error("kv is down"));
 		expect(await configRoute(host, "/config")).toMatchObject({ enabled: true });
 	});
+
+	it("keeps the storage's own error out of the answer", async () => {
+		const { host } = memoryHost();
+		const cause = new Error("no such table: _options at db.internal:5432");
+		host.settings.get = () => Promise.reject(cause);
+		const error = await configRoute(host, "/config").then(() => null, (e: unknown) => e as Error);
+		expect(error?.message).toBe("Rank+ accessibility: the settings could not be read");
+		expect(error?.cause).toBe(cause);
+	});
 });
 
 describe("toolbarRoute", () => {
